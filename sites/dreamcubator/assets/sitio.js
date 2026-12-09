@@ -1,0 +1,62 @@
+{
+const D = window.DREAM || {};
+const CONEJO = `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#6A23C2"/><g fill="#FCFAFE"><path d="M23.5 31C18 22 17.5 8.5 22.5 7.5S30 18 30 29z"/><path d="M37 29c.5-10.5 4.5-22 9.5-21s1.5 14-5.5 22z"/><ellipse cx="32" cy="41" rx="13.5" ry="12"/></g><path d="M23.6 14.5c1.5 4 3 9 3.6 13" stroke="#E7D9FB" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="27.5" cy="39.5" r="1.9" fill="#120822"/><circle cx="36.5" cy="39.5" r="1.9" fill="#120822"/><path d="M30 45q2 1.8 4 0" stroke="#120822" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
+const pagina = document.body.dataset.pagina || "";
+const nav = [["index.html","Dreamcubator","inicio"],["suenos.html","sueñOS.io","suenos"],["paquete.html","Paquete $999","paquete"],["herramientas.html","Herramientas","herramientas"]];
+const navEl = document.getElementById("nav");
+if (navEl) navEl.outerHTML = `<header class="nav"><div class="wrap">
+  <a class="logo" href="index.html">${CONEJO}<span>Dreamcubator <small class="by">by Happpy</small></span></a>
+  <nav aria-label="Principal"><ul>${nav.map(([h,t,k])=>`<li><a href="${h}"${k===pagina?' aria-current="page"':''}>${t}</a></li>`).join("")}</ul></nav>
+  <a class="btn chico" href="grand-opening.html">Grand Opening, 15 dic</a></div></header>`;
+const pie = document.getElementById("pie");
+if (pie) pie.outerHTML = `<footer><div class="wrap">
+  <div><a class="logo" href="index.html" style="margin-bottom:12px">${CONEJO}<span style="color:#FCFBFE">Dreamcubator <small class="by">by Happpy</small></span></a>
+  <p>Mi sueño es hacer el tuyo realidad. Sigue al conejo blanco y tómate la morada.</p></div>
+  <div><h4>Dreamcubator</h4><ul><li><a href="index.html">La incubadora</a></li><li><a href="grand-opening.html">Grand Opening</a></li><li><a href="index.html#cohort">Cohort 01</a></li></ul></div>
+  <div><h4>sueñOS.io</h4><ul><li><a href="suenos.html">El sistema operativo</a></li><li><a href="paquete.html">Paquete de $999 MXN</a></li><li><a href="herramientas.html">Herramientas</a></li></ul></div>
+  <div><h4>Happpy</h4><ul><li><a href="${D.comunidad}">Comunidad y academia</a></li><li><a href="grand-opening.html">Clases gratis en vivo</a></li></ul></div>
+  <p class="legal">Dreamcubator y sueñOS.io son de Happpy. Dreamcubator no promete ingresos ni resultados. Pagar desbloquea herramientas y acompañamiento; el trabajo y los resultados son tuyos. Precios en pesos mexicanos (MXN).</p>
+</div></footer>`;
+document.querySelectorAll(".conejo").forEach(el => el.innerHTML = CONEJO);
+/* ligas desde config */
+document.querySelectorAll("[data-liga]").forEach(a => {
+  const url = D[a.dataset.liga];
+  if (url) { a.href = url; if (/^https?:/.test(url)) a.rel = "noopener"; }
+  else {
+    a.href = "#"; a.addEventListener("click", e => e.preventDefault());
+    a.setAttribute("aria-disabled","true"); a.title = "Liga pendiente";
+    if (!a.nextElementSibling || !a.nextElementSibling.classList.contains("pendiente")) {
+      const s = document.createElement("p"); s.className = "pendiente"; s.textContent = "Liga de pago pendiente";
+      if (a.dataset.nota !== "no") a.insertAdjacentElement("afterend", s);
+    }
+  }
+});
+/* conteo al Grand Opening */
+const c = document.getElementById("conteo");
+if (c && D.grandOpeningISO) {
+  const meta = new Date(D.grandOpeningISO).getTime();
+  const pinta = () => {
+    let s = Math.max(0, Math.floor((meta - Date.now()) / 1000));
+    if (s === 0) { c.innerHTML = '<div><b>En vivo</b><span>ya empezamos</span></div>'; return; }
+    const d = Math.floor(s/86400); s%=86400; const h = Math.floor(s/3600); s%=3600; const m = Math.floor(s/60); s%=60;
+    c.innerHTML = [[d,"días"],[h,"horas"],[m,"min"],[s,"seg"]].map(([n,t])=>`<div><b>${String(n).padStart(2,"0")}</b><span>${t}</span></div>`).join("");
+  };
+  pinta(); setInterval(pinta, 1000);
+}
+/* formulario de registro */
+const f = document.getElementById("registro");
+if (f) {
+  if (D.formGHL) {
+    const fr = document.createElement("iframe");
+    fr.src = D.formGHL; fr.title = "Registro al Grand Opening"; fr.style.cssText = "width:100%;min-height:520px;border:0;border-radius:24px;background:#FCFBFE";
+    f.replaceWith(fr);
+  } else {
+    f.addEventListener("submit", e => {
+      e.preventDefault();
+      if (D.registroGrandOpening) { location.href = D.registroGrandOpening; return; }
+      f.querySelector(".ok").style.display = "block";
+      f.querySelector(".ok").textContent = "Vista previa: falta conectar este formulario a GHL, así que tus datos no se guardaron.";
+    });
+  }
+}
+}
