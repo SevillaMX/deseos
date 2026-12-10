@@ -2,7 +2,7 @@
 const D = window.DREAM || {};
 const CONEJO = `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#6A23C2"/><g fill="#FCFAFE"><path d="M23.5 31C18 22 17.5 8.5 22.5 7.5S30 18 30 29z"/><path d="M37 29c.5-10.5 4.5-22 9.5-21s1.5 14-5.5 22z"/><ellipse cx="32" cy="41" rx="13.5" ry="12"/></g><path d="M23.6 14.5c1.5 4 3 9 3.6 13" stroke="#E7D9FB" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="27.5" cy="39.5" r="1.9" fill="#120822"/><circle cx="36.5" cy="39.5" r="1.9" fill="#120822"/><path d="M30 45q2 1.8 4 0" stroke="#120822" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
 const pagina = document.body.dataset.pagina || "";
-const nav = [["index.html","Dreamcubator","inicio"],["suenos.html","sueñOS.io","suenos"],["paquete.html","Paquete $999","paquete"],["herramientas.html","Herramientas","herramientas"]];
+const nav = [["index.html","Dreamcubator","inicio"],["suenos.html","sueñOS.io","suenos"],["aplicar.html","Aplica","aplicar"],["herramientas.html","Herramientas","herramientas"]];
 const navEl = document.getElementById("nav");
 if (navEl) navEl.outerHTML = `<header class="nav"><div class="wrap">
   <a class="logo" href="index.html">${CONEJO}<span>Dreamcubator <small class="by">by Happpy</small></span></a>
@@ -13,8 +13,8 @@ if (pie) pie.outerHTML = `<footer><div class="wrap">
   <div><a class="logo" href="index.html" style="margin-bottom:12px">${CONEJO}<span style="color:#FCFBFE">Dreamcubator <small class="by">by Happpy</small></span></a>
   <p>Mi sueño es hacer el tuyo realidad. Sigue al conejo blanco y tómate la morada.</p></div>
   <div><h4>Dreamcubator</h4><ul><li><a href="index.html">La incubadora</a></li><li><a href="grand-opening.html">Grand Opening</a></li><li><a href="index.html#cohort">Cohort 01</a></li></ul></div>
-  <div><h4>sueñOS.io</h4><ul><li><a href="suenos.html">El sistema operativo</a></li><li><a href="paquete.html">Paquete de $999 MXN</a></li><li><a href="herramientas.html">Herramientas</a></li></ul></div>
-  <div><h4>Happpy</h4><ul><li><a href="${D.comunidad}">Comunidad y academia</a></li><li><a href="grand-opening.html">Clases gratis en vivo</a></li></ul></div>
+  <div><h4>sueñOS.io</h4><ul><li><a href="suenos.html">El sistema operativo</a></li><li><a href="aplicar.html">Studio y Startup</a></li><li><a href="herramientas.html">Herramientas</a></li></ul></div>
+  <div><h4>Happpy</h4><ul><li><a href="${D.comunidad}">Comunidad (Social)</a></li><li><a href="grand-opening.html">Clases gratis en vivo</a></li></ul></div>
   <p class="legal">Dreamcubator y sueñOS.io son de Happpy. Dreamcubator no promete ingresos ni resultados. Pagar desbloquea herramientas y acompañamiento; el trabajo y los resultados son tuyos. Precios en pesos mexicanos (MXN). Dreamcubator no es un posgrado ni un programa con validez oficial. Para mayores de 18 años.</p>
 </div></footer>`;
 document.querySelectorAll(".conejo").forEach(el => el.innerHTML = CONEJO);
@@ -26,7 +26,7 @@ document.querySelectorAll("[data-liga]").forEach(a => {
     a.href = "#"; a.addEventListener("click", e => e.preventDefault());
     a.setAttribute("aria-disabled","true"); a.title = "Liga pendiente";
     if (!a.nextElementSibling || !a.nextElementSibling.classList.contains("pendiente")) {
-      const s = document.createElement("p"); s.className = "pendiente"; s.textContent = "Liga de pago pendiente";
+      const s = document.createElement("p"); s.className = "pendiente"; s.textContent = a.dataset.liga === "aplicar" ? "Formulario pendiente" : "Liga de pago pendiente";
       if (a.dataset.nota !== "no") a.insertAdjacentElement("afterend", s);
     }
   }
@@ -64,6 +64,7 @@ if (f) {
         if (!r.ok) throw new Error(r.status);
         ok.textContent = "¡Listo, " + (v("nombre") || "Dreamer") + "! Tu lugar está apartado. Te llega el link de la clase a tu correo.";
         f.querySelectorAll("label").forEach(l => l.style.display = "none"); btn.style.display = "none";
+        setTimeout(() => { location.href = "paquete.html"; }, 1200);
       } catch (_) {
         ok.textContent = "Vista previa: el registro todavía no está conectado, así que tus datos no se guardaron.";
         btn.disabled = false;
