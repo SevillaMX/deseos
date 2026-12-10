@@ -2,11 +2,53 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/", "has": [{ "type": "host", "value": "xn--sueos-qta.io" }], "destination": "/suenos.html" },
-    { "source": "/", "has": [{ "type": "host", "value": "www.xn--sueos-qta.io" }], "destination": "/suenos.html" }
+    {
+      "source": "/_api/:path*",
+      "destination": "https://brandna.floot.app/_api/:path*"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "xn--sueos-qta.io"
+        }
+      ],
+      "destination": "/suenos.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.xn--sueos-qta.io"
+        }
+      ],
+      "destination": "/suenos.html"
+    }
   ],
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "suenos.io" }], "destination": "https://xn--sueos-qta.io/:path*", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.suenos.io" }], "destination": "https://xn--sueos-qta.io/:path*", "permanent": true }
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "suenos.io"
+        }
+      ],
+      "destination": "https://xn--sueos-qta.io/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suenos.io"
+        }
+      ],
+      "destination": "https://xn--sueos-qta.io/:path*",
+      "permanent": true
+    }
   ]
 }

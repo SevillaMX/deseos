@@ -15,7 +15,7 @@ if (pie) pie.outerHTML = `<footer><div class="wrap">
   <div><h4>Dreamcubator</h4><ul><li><a href="index.html">La incubadora</a></li><li><a href="grand-opening.html">Grand Opening</a></li><li><a href="index.html#cohort">Cohort 01</a></li></ul></div>
   <div><h4>sueñOS.io</h4><ul><li><a href="suenos.html">El sistema operativo</a></li><li><a href="paquete.html">Paquete de $999 MXN</a></li><li><a href="herramientas.html">Herramientas</a></li></ul></div>
   <div><h4>Happpy</h4><ul><li><a href="${D.comunidad}">Comunidad y academia</a></li><li><a href="grand-opening.html">Clases gratis en vivo</a></li></ul></div>
-  <p class="legal">Dreamcubator y sueñOS.io son de Happpy. Dreamcubator no promete ingresos ni resultados. Pagar desbloquea herramientas y acompañamiento; el trabajo y los resultados son tuyos. Precios en pesos mexicanos (MXN).</p>
+  <p class="legal">Dreamcubator y sueñOS.io son de Happpy. Dreamcubator no promete ingresos ni resultados. Pagar desbloquea herramientas y acompañamiento; el trabajo y los resultados son tuyos. Precios en pesos mexicanos (MXN). Dreamcubator no es un posgrado ni un programa con validez oficial. Para mayores de 18 años.</p>
 </div></footer>`;
 document.querySelectorAll(".conejo").forEach(el => el.innerHTML = CONEJO);
 /* ligas desde config */
@@ -51,11 +51,24 @@ if (f) {
     fr.src = D.formGHL; fr.title = "Registro al Grand Opening"; fr.style.cssText = "width:100%;min-height:520px;border:0;border-radius:24px;background:#FCFBFE";
     f.replaceWith(fr);
   } else {
-    f.addEventListener("submit", e => {
+    f.addEventListener("submit", async e => {
       e.preventDefault();
+      const ok = f.querySelector(".ok"), btn = f.querySelector("button");
+      const v = n => (f.elements[n].value || "").trim();
       if (D.registroGrandOpening) { location.href = D.registroGrandOpening; return; }
-      f.querySelector(".ok").style.display = "block";
-      f.querySelector(".ok").textContent = "Vista previa: falta conectar este formulario a GHL, así que tus datos no se guardaron.";
+      btn.disabled = true;
+      let dev = ""; try { dev = localStorage.getItem("dc_device") || ""; if (!dev) { dev = "go-" + Math.random().toString(36).slice(2); localStorage.setItem("dc_device", dev); } } catch (_) { dev = "go-" + Date.now(); }
+      try {
+        const r = await fetch(D.leadEndpoint, { method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ herramienta: "grand-opening", nombre: v("nombre"), contacto: v("whatsapp") ? v("correo") + " · " + v("whatsapp") : v("correo"), device: dev }) });
+        if (!r.ok) throw new Error(r.status);
+        ok.textContent = "¡Listo, " + (v("nombre") || "Dreamer") + "! Tu lugar está apartado. Te llega el link de la clase a tu correo.";
+        f.querySelectorAll("label").forEach(l => l.style.display = "none"); btn.style.display = "none";
+      } catch (_) {
+        ok.textContent = "Vista previa: el registro todavía no está conectado, así que tus datos no se guardaron.";
+        btn.disabled = false;
+      }
+      ok.style.display = "block";
     });
   }
 }

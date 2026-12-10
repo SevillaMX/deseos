@@ -24,3 +24,6 @@ Vercel saca el certificado HTTPS solo. Los cambios de DNS tardan de minutos a un
 
 ## 4. Ligas pendientes
 Todas viven en `assets/config.js`: registro del Grand Opening (formulario GHL), checkouts PayPal/GHL de $333, $999 y $3,333 MXN, y aplicación a Dreamcubator. Mientras estén vacías, el botón dice "Liga de pago pendiente".
+
+## 5. Registro del Grand Opening
+El formulario manda los datos a la base única (Floot BranDNA, `POST /_api/hub/lead` con `herramienta: "grand-opening"`). `vercel.json` reenvía `/_api/*` a `brandna.floot.app`, así que funciona en cuanto el sitio esté en Vercel. Falta que el hub acepte la herramienta `grand-opening` y la etiquete en GHL.

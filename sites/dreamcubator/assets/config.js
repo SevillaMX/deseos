@@ -10,6 +10,8 @@ window.DREAM = {
   happpier: "",               // checkout Happpier $3,333 MXN al mes
   dreamcubator: "",           // aplicación a Dreamcubator Cohort 01
   comunidad: "https://comunidad.happpy.mba",
+  paqueteApp: "https://brandna.floot.app/paquete",
+  leadEndpoint: "/_api/hub/lead",   // base única (Floot BranDNA); vercel.json lo redirige a brandna.floot.app
   brandna: "https://brandna.floot.app",
   delSuenoAlPlan: "https://claude.ai/artifact/RTaxXbHu8MWv6RZdgXSTXs",
   flujoGuiado: "https://claude.ai/artifact/7Np6Fc3wVgspH8K9GfZTd7",
