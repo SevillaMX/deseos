@@ -18,6 +18,32 @@ if (pie) pie.outerHTML = `<footer><div class="wrap">
   <p class="legal">Dreamcubator y sueñOS.io son de Happpy. Dreamcubator no promete ingresos ni resultados. Pagar desbloquea herramientas y acompañamiento; el trabajo y los resultados son tuyos. Precios en pesos mexicanos (MXN). Dreamcubator no es un posgrado ni un programa con validez oficial. Para mayores de 18 años.</p>
 </div></footer>`;
 document.querySelectorAll(".conejo").forEach(el => el.innerHTML = CONEJO);
+
+/* botón fijo en celular (palanca 4) */
+const B = document.body.dataset;
+if (B.ctaTexto) {
+  const bar = document.createElement("div"); bar.className = "barra-cta";
+  const a = document.createElement("a"); a.className = "btn"; a.textContent = B.ctaTexto;
+  if (B.ctaLiga) { a.dataset.liga = B.ctaLiga; a.dataset.nota = "no"; } else a.href = B.ctaHref || "#";
+  bar.appendChild(a); document.body.appendChild(bar);
+  const hero = document.querySelector(".hero");
+  if (hero && "IntersectionObserver" in window) new IntersectionObserver(([e]) => bar.classList.toggle("ver", !e.isIntersecting)).observe(hero);
+  else bar.classList.add("ver");
+}
+/* medir en qué sección se va la gente: evento escena:cambio */
+if ("IntersectionObserver" in window) {
+  const vistas = new Set();
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const id = e.target.id || ("seccion-" + [...e.target.parentNode.children].indexOf(e.target));
+    const det = { pagina, escena: id };
+    window.dispatchEvent(new CustomEvent("escena:cambio", { detail: det }));
+    if (vistas.has(id)) return; vistas.add(id);
+    (window.dataLayer = window.dataLayer || []).push({ event: "escena_cambio", ...det });
+    if (typeof window.fbq === "function") window.fbq("trackCustom", "EscenaVista", det);
+  }), { threshold: .5 });
+  document.querySelectorAll("main > section").forEach(s => io.observe(s));
+}
 /* ligas desde config */
 document.querySelectorAll("[data-liga]").forEach(a => {
   const url = D[a.dataset.liga];
