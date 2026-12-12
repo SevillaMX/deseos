@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aplica a Studio o Startup · Dreamcubator</title>
 <meta name="description" content="Tu marketing operando todos los días, sin hacerlo todo a mano. Studio: lo hacemos por ti. Startup: lo construimos contigo. Programa de 99 días por US$3,333 en 3 pagos de US$1,111. Video gratis y consultoría gratuita de 21 minutos.">
-<meta name="claude:search" content="Landing de venta de Dreamcubator by Happpy para el programa de 99 días de 3,333 dólares en tres pagos de 1,111. Video gratis sin registro arriba, quiz de siete preguntas debajo que lleva a una consultoría gratuita de 21 minutos, dos caminos (Studio, lo hacemos por ti; Startup, la incubadora Dreamcubator Cohort 01, lo construimos contigo), para quién es, cómo se entra con una aplicación de siete preguntas y una llamada de 21 minutos, preguntas frecuentes y cierre. Look piedra cálida con púrpura real mate y petróleo.">
+<meta name="claude:search" content="Landing de venta de Dreamcubator by Happpy para el programa de 99 días de 3,333 dólares en tres pagos de 1,111. Video gratis sin registro arriba, Sueño Score debajo (15 preguntas de sí o no en 5 áreas) que da un reporte personal y, a quien califica, una consultoría gratuita de 21 minutos, dos caminos (Studio, lo hacemos por ti; Startup, la incubadora Dreamcubator Cohort 01, lo construimos contigo), para quién es, cómo se entra con una aplicación de siete preguntas y una llamada de 21 minutos, preguntas frecuentes y cierre. Look piedra cálida con púrpura real mate y petróleo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -97,6 +97,26 @@
 .fin p{color:var(--suave)}
 .nota-p{font-size:13px;color:var(--suave);background:var(--papel);border-radius:12px;padding:10px 12px}
 @media(max-width:900px){.apl{grid-template-columns:minmax(0,1fr)}.apl .lado-a{position:static}}
+/* sueño score */
+[hidden]{display:none!important}
+.intro-s{display:grid;gap:16px}
+.intro-s h3{font-size:clamp(1.5rem,1.2rem + 1vw,2rem);letter-spacing:-.035em;line-height:1.08}
+.intro-s ul{list-style:none;padding:0;display:grid;gap:10px;margin:4px 0 8px}
+.intro-s li{display:flex;gap:10px;align-items:center;font-size:16px}
+.intro-s li i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--petroleo);color:#fff;flex:none}
+.barra-s{height:6px;border-radius:9px;background:var(--piedra2);overflow:hidden;margin-bottom:6px}
+.barra-s i{display:block;height:100%;width:0;background:var(--purpura);border-radius:9px;transition:width .45s var(--ease)}
+.meta-s{display:flex;justify-content:space-between;font-size:13px;color:var(--suave);font-weight:500;margin-bottom:18px}
+.meta-s b{color:var(--purpura);font-weight:600}
+.sn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.sn button{font:inherit;font-size:17px;font-weight:600;min-height:64px;border-radius:18px;border:0;cursor:pointer;background:var(--blanco);color:var(--tinta);box-shadow:inset 0 0 0 1.5px rgba(21,29,43,.12);transition:box-shadow .2s,background .2s,transform .2s var(--ease)}
+.sn button:hover{box-shadow:inset 0 0 0 2px var(--purpura)}
+.sn button:active{transform:scale(.97)}
+.sn button.sel{background:#F1ECF7;box-shadow:inset 0 0 0 2px var(--purpura)}
+.paso-f input[type=email],.paso-f input[type=number]{font:inherit;font-size:16px;width:100%;min-height:54px;padding:14px 16px;border-radius:16px;border:1.5px solid rgba(21,29,43,.14);background:var(--blanco);color:var(--tinta)}
+.paso-f .ayuda{font-size:14px;color:var(--suave)}
+.ops.dos{grid-template-columns:1fr 1fr}
+@media(max-width:520px){.ops.dos{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -109,7 +129,7 @@
 
 <header class="nav"><div class="w"><div class="bar">
   <a class="logo" href="index.html"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></a>
-  <a class="btn chico" href="#aplicar">Consultoría gratis</a>
+  <a class="btn chico" href="#aplicar">Sueño Score</a>
 </div></div></header>
 
 <main>
@@ -120,7 +140,7 @@
         <span class="pase"><b><i></i>Studio o Startup</b><span class="lg">Programa de 99 días · Cohort 01 cierra el 8 de enero</span><span class="ct">Cierra el 8 de enero</span></span>
         <h1>Tu marketing operando todos los días, sin hacerlo todo <em class="s">a mano.</em></h1>
       </div>
-      <p data-revelar style="transition-delay:.1s">Dos caminos para que tu negocio crezca.<br>Lo hacemos por ti, o lo construimos contigo.<br>Mira el video gratis, sin registrarte.<br>Luego contesta 7 preguntas y ve si calificas para tu consultoría.</p>
+      <p data-revelar style="transition-delay:.1s">Dos caminos para que tu negocio crezca.<br>Lo hacemos por ti, o lo construimos contigo.<br>Mira el video gratis, sin registrarte.<br>Luego saca tu Sueño Score en 3 minutos.</p>
     </div>
     <div class="vsl" id="vsl" data-revelar style="transition-delay:.18s">
       <div class="portada" role="img" aria-label="Portada del video: Pepe explica los dos caminos en 3 minutos">
@@ -132,8 +152,8 @@
       </div>
     </div>
     <div class="bajo-video" data-revelar>
-      <div class="chips"><span>Video gratis, sin registro</span><span>Quiz de 7 preguntas</span><span>Consultoría gratis de 21 min</span><span>Programa de 99 días</span></div>
-      <a class="btn" href="#aplicar">Quiero mi consultoría gratis <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a>
+      <div class="chips"><span>Video gratis, sin registro</span><span>Sueño Score en 3 min</span><span>Consultoría gratis de 21 min</span><span>Programa de 99 días</span></div>
+      <a class="btn" href="#aplicar">Sacar mi Sueño Score <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a>
     </div>
   </div>
 </section>
@@ -141,32 +161,27 @@
 <section class="sec osc" id="aplicar">
   <div class="w apl">
     <div class="lado-a" data-revelar>
-      <span class="eti"><i></i>Quiz · 7 preguntas</span>
-      <h2 style="margin-top:18px">¿Calificas para tu <em class="s">consultoría?</em></h2>
-      <p>Consultoría gratuita de 21 minutos sobre cómo vas a recuperar tu inversión y transformar tu negocio.<br>Si calificas, eliges la hora al terminar.<br>No te compromete a nada y no garantizamos resultados.</p>
+      <span class="eti"><i></i>Sueño Score · gratis</span>
+      <h2 style="margin-top:18px">¿Qué tan listo está tu negocio para crecer sin que tú hagas todo <em class="s">a mano?</em></h2>
+      <p>Contesta 15 preguntas de sí o no en 3 minutos y recibe tu Sueño Score: tu puntaje en 5 áreas y qué mover primero.</p>
     </div>
     <div class="caja" data-revelar id="caja">
-      <form id="aplicacion" novalidate>
-        <div class="prog" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="paso-f on" data-p="1"><span class="n">1 de 7</span><label class="q" for="f-sueno">Tu sueño en una frase.</label><input id="f-sueno" name="sueno" type="text" placeholder="Ej. Una clínica con agenda llena y tiempo para mi hija" required></div>
-        <div class="paso-f" data-p="2"><span class="n">2 de 7</span><label class="q" for="f-vende">¿Qué vendes hoy, o qué quieres vender, y a qué precio aproximado?</label><input id="f-vende" name="vende" type="text" placeholder="Ej. Paquete de 3 sesiones, $2,400 MXN" required></div>
-        <div class="paso-f" data-p="3"><span class="n">3 de 7</span><span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Cuánto vendiste en los últimos 33 días?</span><div class="ops">
-          <label><input type="radio" name="ventas" value="$0" required>$0</label>
-          <label><input type="radio" name="ventas" value="hasta $30,000 MXN">Hasta $30,000 MXN</label>
-          <label><input type="radio" name="ventas" value="$30,000–150,000 MXN">$30,000 a $150,000 MXN</label>
-          <label><input type="radio" name="ventas" value="más de $150,000 MXN">Más de $150,000 MXN</label></div></div>
-        <div class="paso-f" data-p="4"><span class="n">4 de 7</span><label class="q" for="f-horas">¿Cuántas horas a la semana le puedes dar del 11 de enero al 19 de abril?</label><input id="f-horas" name="horas" type="text" inputmode="numeric" placeholder="Ej. 6 horas" required></div>
-        <div class="paso-f" data-p="5"><span class="n">5 de 7</span><span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Qué camino te interesa y puedes invertir US$3,333 en 99 días, en 3 pagos de US$1,111?</span><div class="ops">
-          <label><input type="radio" name="camino" value="Studio" required>Sí, Studio (lo hacemos por ti)</label>
-          <label><input type="radio" name="camino" value="Startup">Sí, Startup (lo construimos contigo)</label>
-          <label><input type="radio" name="camino" value="Sí, con plan">Sí, pero necesito ver un plan</label>
-          <label><input type="radio" name="camino" value="No por ahora">No por ahora</label></div></div>
-        <div class="paso-f" data-p="6"><span class="n">6 de 7</span><label class="q" for="f-porque">¿Por qué ahora?</label><textarea id="f-porque" name="porque" placeholder="Lo que te hizo aplicar hoy" required></textarea></div>
-        <div class="paso-f" data-p="7"><span class="n">7 de 7</span><label class="q" for="f-nombre">¿A dónde te mandamos tu resultado?</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="WhatsApp con lada, ej. +52 55 1234 5678" required><input name="correo" type="email" autocomplete="email" inputmode="email" placeholder="Tu correo" required></div>
+      <div class="intro-s" id="intro-s">
+        <h3>Tu Sueño Score en 3 minutos.</h3>
+        <ul>
+          <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Gratis.</li>
+          <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Resultado al instante.</li>
+          <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Te llevas tu plan de 99 días.</li>
+        </ul>
+        <div><button type="button" class="btn" id="empezar">Sacar mi Sueño Score <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></button></div>
+      </div>
+      <form id="quiz" novalidate hidden>
+        <div class="barra-s" aria-hidden="true"><i id="barra"></i></div>
+        <div class="meta-s"><span id="cuenta">1 de 15</span><b id="area"></b></div>
+        <div id="pasos"></div>
         <p class="err" id="err" role="alert">Contesta esta pregunta para seguir.</p>
         <div class="nav-f"><button type="button" class="atras" id="atras" hidden>← Atrás</button><button type="submit" class="btn" id="sig" style="margin-left:auto">Siguiente <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></button></div>
       </form>
-      <div class="fin" id="fin-cal"><span class="eti"><i></i>Calificas</span><h3>Elige la hora de tu consultoría gratis.</h3><p>Son 21 minutos con Salomón, por videollamada, sobre cómo vas a recuperar tu inversión.<br>Ten a la mano tu número de los últimos 33 días.</p><div id="cal"></div><p class="nota-p" id="nota-cal">Vista previa: el calendario de 21 minutos todavía no está conectado.</p></div>
     </div>
   </div>
 </section>
@@ -253,7 +268,7 @@
       <p data-revelar>Hablamos con cada persona.<br>Si no es para ti, te lo decimos.</p>
     </div>
     <div class="entrar">
-      <div data-revelar><b>1</b><h3>Ves el video y contestas</h3><p>El video es gratis y sin registro.<br>Luego, siete preguntas en unos 3 minutos.</p></div>
+      <div data-revelar><b>1</b><h3>Sacas tu Sueño Score</h3><p>El video es gratis y sin registro.<br>Luego, 15 preguntas de sí o no y tu reporte al instante.</p></div>
       <div data-revelar style="transition-delay:.08s"><b>2</b><h3>Consultoría gratis de 21 minutos</h3><p>Salomón, del equipo, revisa contigo cómo vas a recuperar tu inversión y transformar tu negocio, y cuál camino te conviene.</p></div>
       <div data-revelar style="transition-delay:.16s"><b>3</b><h3>Decides</h3><p>Si es para ti, empiezas ese mismo día con tu liga de pago.</p></div>
     </div>
@@ -282,7 +297,7 @@
     <div class="cierre" data-revelar>
       <svg class="conejo-g" fill="#F3F1EC" aria-hidden="true" viewBox="0 0 100 100"><use href="#cc"/></svg>
       <div><span class="eti" style="color:rgba(243,241,236,.7)"><i style="background:#C9B8E3"></i>Mi sueño es hacer el tuyo realidad</span><h2 style="margin-top:18px">Abres sueñOS con tu café. Ya se <em class="s">publicó.</em></h2><p>Ya se contestó, ya se agendó.<br>Tú solo decides.</p></div>
-      <div><a class="btn lav" href="#aplicar">Quiero mi consultoría gratis <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a><p style="font-size:14px;margin-top:14px">Cohort 01: 33 lugares, cierre el viernes 8 de enero.</p></div>
+      <div><a class="btn lav" href="#aplicar">Sacar mi Sueño Score <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a><p style="font-size:14px;margin-top:14px">Cohort 01: 33 lugares, cierre el viernes 8 de enero.</p></div>
     </div>
   </div>
 </section>
@@ -290,15 +305,16 @@
 
 <footer><div class="w">
   <div><a class="logo" href="index.html" style="padding:0;margin-bottom:12px"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></a><p>Sigue al conejo blanco y tómate la morada.</p></div>
-  <div><h5>Dreamcubator</h5><ul><li><a href="index.html">Inicio</a></li><li><a href="#aplicar">Consultoría gratis</a></li></ul></div>
+  <div><h5>Dreamcubator</h5><ul><li><a href="index.html">Inicio</a></li><li><a href="#aplicar">Sueño Score</a></li></ul></div>
   <div><h5>sueñOS.io</h5><ul><li><a href="pack.html">Pack de Tools</a></li></ul></div>
   <div><h5>Happpy</h5><ul><li><a href="https://comunidad.happpy.mba">Comunidad gratis</a></li></ul></div>
   <p class="legal">Dreamcubator y sueñOS.io son de Happpy.<br>No prometemos ingresos ni resultados.<br>No hacemos reembolsos.<br>Precios en dólares (USD).<br>Dreamcubator no es un posgrado ni un programa con validez oficial.<br>Para mayores de 18 años.</p>
 </div></footer>
 
-<div class="fijo" id="fijo"><a class="btn" href="#aplicar">Quiero mi consultoría gratis <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a></div>
+<div class="fijo" id="fijo"><a class="btn" href="#aplicar">Sacar mi Sueño Score <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a></div>
 
 <script src="config.js"></script>
+<script src="score-datos.js"></script>
 <script>
 (()=>{
 const D=window.DREAM||{};
@@ -314,29 +330,49 @@ const fio=new IntersectionObserver(es=>{es.forEach(e=>vis[e.target.id]=e.isInter
 const vistas=new Set();
 const sio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id||"cierre";window.dispatchEvent(new CustomEvent("escena:cambio",{detail:{pagina:"aplica",escena:id}}));if(vistas.has(id))return;vistas.add(id);(window.dataLayer=window.dataLayer||[]).push({event:"escena_cambio",pagina:"aplica",escena:id});if(typeof fbq==="function")fbq("trackCustom","EscenaVista",{pagina:"aplica",escena:id});}),{threshold:.4});
 document.querySelectorAll("main>section").forEach(s=>sio.observe(s));
-/* aplicación */
-const caja=document.getElementById("caja");
-if(D.formAplicar){caja.innerHTML=`<iframe src="${D.formAplicar}" title="Aplicación a Studio o Startup" style="width:100%;min-height:640px;border:0;border-radius:20px"></iframe>`;return;}
-const f=document.getElementById("aplicacion"),pasos=[...f.querySelectorAll(".paso-f")],barras=[...f.querySelectorAll(".prog i")],err=document.getElementById("err"),atras=document.getElementById("atras"),sig=document.getElementById("sig");
-let p=0;
-const pinta=()=>{pasos.forEach((el,i)=>el.classList.toggle("on",i===p));barras.forEach((b,i)=>b.classList.toggle("on",i<=p));atras.hidden=p===0;sig.firstChild.textContent=p===pasos.length-1?"Enviar aplicación ":"Siguiente ";err.style.display="none";const c=pasos[p].querySelector("input,textarea");if(c&&p>0)c.focus({preventScroll:true});};
-const valido=()=>[...pasos[p].querySelectorAll("[required]")].every(el=>el.type==="radio"?!!f.querySelector(`input[name="${el.name}"]:checked`):(el.type==="email"?/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()):el.value.trim().length>0));
+/* sueño score */
+const S=window.SCORE,caja=document.getElementById("caja");
+if(D.formAplicar){caja.innerHTML=`<iframe src="${D.formAplicar}" title="Sueño Score" style="width:100%;min-height:640px;border:0;border-radius:20px"></iframe>`;return;}
+const dl=o=>(window.dataLayer=window.dataLayer||[]).push(o);
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const radios=(name,ops,dos)=>`<div class="ops${dos?" dos":""}">`+ops.map((o,i)=>`<label><input type="radio" name="${name}" value="${i}"${i?"":" required"}>${esc(o)}</label>`).join("")+`</div>`;
+const pasos=[];
+S.areas.forEach((a,ai)=>a.q.forEach((q,qi)=>pasos.push({tipo:"sn",area:a.nombre,k:ai*3+qi,html:`<span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em;line-height:1.15">${esc(q[0])}</span><div class="sn"><button type="button" data-v="1">Sí</button><button type="button" data-v="0">No</button></div>`})));
+pasos.push({tipo:"form",area:"Tu reporte",html:`<label class="q" for="f-nombre">¿A dónde te mandamos tu reporte?</label><p class="ayuda">Para mandarte tu reporte por WhatsApp y correo.</p><input id="f-nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="WhatsApp con lada, ej. +52 55 1234 5678" required><input name="correo" type="email" autocomplete="email" inputmode="email" placeholder="Tu correo" required>`});
+pasos.push({tipo:"form",area:"Para conocerte",html:`<span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Cuánto vendiste en los últimos 33 días?</span>${radios("v",S.ventas,true)}<label class="ayuda" for="f-ticket">¿Cuánto cuesta lo que más vendes? En dólares, opcional.</label><input id="f-ticket" name="t" type="number" min="1" inputmode="numeric" placeholder="Ej. 500">`});
+pasos.push({tipo:"form",area:"Para conocerte",html:`<label class="q" for="f-meta">¿Qué quieres lograr en los próximos 99 días?</label><input id="f-meta" name="m" type="text" maxlength="160" placeholder="Ej. Tener 10 clientes nuevos al mes" required>`});
+pasos.push({tipo:"form",area:"Para conocerte",html:`<span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Qué te frena hoy?</span>${radios("f",S.frenos,true)}`});
+pasos.push({tipo:"form",area:"Para conocerte",html:`<span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Cómo prefieres avanzar?</span>${radios("p",S.prefs)}`});
+pasos.push({tipo:"form",area:"Para conocerte",html:`<span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Puedes invertir US$3,333 en 99 días, en 3 pagos de US$1,111?</span>${radios("i",S.inv)}`});
+pasos.push({tipo:"form",area:"Último paso",html:`<label class="q" for="f-mas">¿Algo más que debamos saber?</label><textarea id="f-mas" name="x" maxlength="500" placeholder="Opcional"></textarea>`});
+const f=document.getElementById("quiz"),cont=document.getElementById("pasos"),err=document.getElementById("err"),atras=document.getElementById("atras"),sig=document.getElementById("sig"),barra=document.getElementById("barra"),cuenta=document.getElementById("cuenta"),area=document.getElementById("area");
+cont.innerHTML=pasos.map((x,i)=>`<div class="paso-f" data-i="${i}">${x.html}</div>`).join("");
+const els=[...cont.children],resp=Array(15).fill(null);let p=0;
+const pinta=()=>{els.forEach((el,i)=>el.classList.toggle("on",i===p));const x=pasos[p];barra.style.width=Math.round(p/pasos.length*100)+"%";cuenta.textContent=x.tipo==="sn"?`${p+1} de 15`:"Casi listo";area.textContent=x.area;atras.hidden=p===0;sig.hidden=x.tipo==="sn";sig.firstChild.textContent=p===pasos.length-1?"Ver mi Sueño Score ":"Siguiente ";err.style.display="none";
+  if(x.tipo==="sn")els[p].querySelectorAll("button").forEach(b=>b.classList.toggle("sel",resp[x.k]!==null&&String(resp[x.k])===b.dataset.v));
+  else{const c=els[p].querySelector("input[type=text],input[type=tel],textarea");if(c)c.focus({preventScroll:true});}};
+const valido=()=>[...els[p].querySelectorAll("[required]")].every(el=>el.type==="radio"?!!f.querySelector(`input[name="${el.name}"]:checked`):(el.type==="email"?/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()):el.value.trim().length>0));
+const avanza=()=>{p++;pinta();dl({event:"score_paso",paso:p+1});};
+cont.addEventListener("click",e=>{const b=e.target.closest(".sn button");if(!b)return;const x=pasos[p];resp[x.k]=+b.dataset.v;pinta();setTimeout(avanza,160);});
+document.getElementById("empezar").onclick=()=>{document.getElementById("intro-s").hidden=true;f.hidden=false;pinta();dl({event:"score_empezo"});if(typeof fbq==="function")fbq("trackCustom","ScoreEmpezo");};
 atras.onclick=()=>{p=Math.max(0,p-1);pinta();};
 f.addEventListener("submit",async e=>{
   e.preventDefault();
+  if(pasos[p].tipo==="sn")return;
   if(!valido()){err.style.display="block";return;}
-  if(p<pasos.length-1){p++;pinta();(window.dataLayer=window.dataLayer||[]).push({event:"aplicacion_paso",paso:p+1});return;}
-  const d=Object.fromEntries(new FormData(f).entries());
+  if(p<pasos.length-1){avanza();return;}
+  const fd=Object.fromEntries(new FormData(f).entries());
+  const d={n:fd.nombre.trim(),r:resp.join(""),v:+fd.v,t:fd.t?Math.round(+fd.t):0,m:fd.m.trim(),f:+fd.f,p:+fd.p,i:+fd.i,x:(fd.x||"").trim()};
+  const pts=resp.reduce((a,b)=>a+b,0),pct=Math.round(pts/15*100),cal=S.califica(d);
   sig.disabled=true;
-  let dev="";try{dev=localStorage.getItem("dc_device")||"";if(!dev){dev="ap-"+Math.random().toString(36).slice(2);localStorage.setItem("dc_device",dev);}}catch(_){dev="ap-"+Date.now();}
-  try{await fetch(D.leadEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({herramienta:"aplicacion-1111",nombre:d.nombre,contacto:[d.correo,d.whatsapp].filter(Boolean).join(" · "),device:dev,respuestas:Object.assign({inversion:d.camino},d)})});}catch(_){}
-  (window.dataLayer=window.dataLayer||[]).push({event:"aplicacion_enviada",camino:d.camino});
-  if(typeof fbq==="function")fbq("track","SubmitApplication",{camino:d.camino});
-  if(d.camino==="No por ahora"){location.href="pack.html";return;}
-  f.style.display="none";const fin=document.getElementById("fin-cal");fin.classList.add("on");
-  if(D.calendario21){document.getElementById("nota-cal").remove();document.getElementById("cal").innerHTML=`<iframe src="${D.calendario21}" title="Agenda tu llamada de 21 minutos" style="width:100%;min-height:620px;border:0;border-radius:18px;background:#fff"></iframe>`;}
+  let dev="";try{dev=localStorage.getItem("dc_device")||"";if(!dev){dev="ss-"+Math.random().toString(36).slice(2);localStorage.setItem("dc_device",dev);}}catch(_){dev="ss-"+Date.now();}
+  const liga=location.href.replace(/aplica\.html.*$/,"")+"score.html#"+S.cod(d);
+  const porArea=S.areas.map((a,ai)=>resp.slice(ai*3,ai*3+3).reduce((x,y)=>x+y,0));
+  try{await fetch(D.leadEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({herramienta:"sueno-score",nombre:d.n,contacto:[fd.correo,fd.whatsapp].filter(Boolean).join(" · "),device:dev,respuestas:{score:pct,nivel:S.nivel(pct),areas:porArea,si_no:d.r,ventas:S.ventas[d.v],ticket_usd:d.t||null,meta:d.m,freno:S.frenos[d.f],prefiere:S.prefs[d.p],inversion:S.inv[d.i],algo_mas:d.x,califica:cal,liga_reporte:liga,nombre:d.n,correo:fd.correo,whatsapp:fd.whatsapp}})});}catch(_){}
+  dl({event:"score_termino",score:pct,califica:cal});
+  if(typeof fbq==="function")fbq("track","Lead",{content_name:"sueno-score",califica:cal});
+  location.href="score.html#"+S.cod(d);
 });
-pinta();
 })();
 </script>
 </body>

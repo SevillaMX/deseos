@@ -4,6 +4,6 @@ window.DREAM = {
   formAplicar: "",      // formulario nativo de GHL (iframe). Si existe, sustituye a la aplicación de muestra
   calendario21: "",     // calendario de 21 minutos de Salomón (GHL). Se abre al terminar la aplicación
   packTools: "",        // checkout PayPal del pack de Tools, US$111 pago único
-  leadEndpoint: "/_api/hub/lead",
+  comunidad:"https://comunidad.happpy.mba", consejosEndpoint:"", leadEndpoint: "/_api/hub/lead",
   grandOpeningISO: "2026-12-16T00:00:00Z"
 };

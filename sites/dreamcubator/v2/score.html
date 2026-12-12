@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tu Sueño Score · Dreamcubator by Happpy</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Tu Sueño Score: tu puntaje en 5 áreas y qué mover primero.">
+<meta name="claude:search" content="Reporte personal del Sueño Score de Dreamcubator by Happpy: saludo con el nombre, puntaje total en porcentaje, barras por área (sueño claro, oferta, contenido y marca, clientes y ventas, sistema), consejos para las dos áreas más bajas, cálculo de cuántos clientes recuperan la inversión de 3,333 dólares, y siguiente paso: consultoría gratuita de 21 minutos para quien califica o comunidad gratis y pack de Tools de 111 dólares para los demás.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+[hidden]{display:none!important}
+:root{--rojo:#B5523F;--ambar:#C39A43}
+.ejemplo{margin-top:104px;background:var(--arena);border-radius:18px;padding:12px 16px;font-size:14.5px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ejemplo a{font-weight:600;text-decoration:underline}
+.rh{padding:120px 0 30px}
+.ejemplo+.rh,.rh.con-ej{padding-top:36px}
+.rh .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;align-items:center}
+.rh h1{font-size:clamp(2.8rem,1.6rem + 4.4vw,5.6rem)}
+.rh h1 em{color:var(--purpura)}
+@media(max-width:800px){.rh .w{grid-template-columns:minmax(0,1fr);gap:28px}}
+.rh p.l{color:var(--suave);font-size:1.14rem;margin-top:22px;max-width:42ch}
+.medidor{background:var(--tinta);color:var(--piedra);border-radius:32px;padding:clamp(24px,3vw,36px);display:grid;justify-items:center;gap:10px;position:relative;overflow:hidden;box-shadow:0 40px 80px -40px rgba(21,29,43,.6)}
+.medidor .deco{position:absolute;right:-50px;bottom:-50px;width:220px;height:220px;opacity:.06}
+.anillo{position:relative;width:240px;height:240px;max-width:62vw;max-height:62vw;flex:none}
+.anillo svg{display:block;width:100%!important;height:100%!important;transform:rotate(-90deg)}
+.anillo circle{fill:none;stroke-width:14}
+.anillo .fondo{stroke:rgba(232,229,223,.1)}
+.anillo .arco{stroke:var(--lavanda);stroke-linecap:round;transition:stroke-dashoffset 1.4s var(--ease)}
+.anillo .num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.anillo .num b,.anillo .num span{display:block;position:static}
+.anillo .num b{font-size:clamp(3.4rem,2.6rem + 2.4vw,4.6rem);font-weight:600;letter-spacing:-.06em;line-height:1}
+.anillo .num span{font-size:13px;color:rgba(232,229,223,.6);margin-top:4px}
+.medidor .nv{font-size:13px;font-weight:600;border-radius:999px;padding:6px 12px;background:rgba(201,184,227,.16);color:var(--lavanda)}
+.medidor small{color:rgba(232,229,223,.55);font-size:13px}
+.areas{display:grid;gap:10px}
+.fila-a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) 54px;gap:18px;align-items:center;background:var(--blanco);border-radius:20px;padding:18px 22px;box-shadow:0 1px 0 rgba(21,29,43,.04)}
+.fila-a h3{font-size:1.1rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.fila-a .pri{font-size:11.5px;font-weight:600;color:var(--purpura);background:#F1ECF7;border-radius:999px;padding:4px 9px;letter-spacing:0}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.seg i{height:12px;border-radius:9px;background:var(--piedra2);transform-origin:left;transition:transform .7s var(--ease)}
+.fila-a .pt{font-weight:600;font-size:1.05rem;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:700px){.fila-a{grid-template-columns:minmax(0,1fr) 44px}.fila-a .seg{grid-column:1/-1;grid-row:2}}
+.consejos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.con{background:var(--blanco);border-radius:26px;padding:clamp(22px,2.6vw,32px);display:grid;gap:14px;align-content:start}
+.con:nth-child(2){background:var(--petroleo);color:#EEF2F0}
+.con .k{font-family:var(--s);font-style:italic;font-size:44px;line-height:1;color:var(--purpura)}
+.con:nth-child(2) .k{color:var(--lavanda)}
+.con ul{list-style:none;padding:0;display:grid;gap:12px}
+.con li{display:flex;gap:12px;font-size:15.5px;line-height:1.5}
+.con li i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--purpura);color:#fff;flex:none;margin-top:1px}
+.con:nth-child(2) li i{background:var(--lavanda);color:var(--tinta)}
+.con .ia{font-size:12.5px;opacity:.6}
+@media(max-width:800px){.consejos{grid-template-columns:minmax(0,1fr)}}
+.meta-q{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.cita{background:var(--papel);border-radius:26px;padding:clamp(22px,2.6vw,32px);box-shadow:inset 0 0 0 1px var(--linea)}
+.cita q{font-family:var(--s);font-style:italic;font-size:clamp(1.6rem,1.2rem + 1.2vw,2.3rem);line-height:1.15;display:block;margin-top:12px}
+.calc{background:var(--purpura);color:#F3F1EC;border-radius:26px;padding:clamp(22px,2.6vw,32px);display:grid;gap:10px;align-content:start}
+.calc b.n{font-size:clamp(3rem,2.4rem + 2vw,4.4rem);font-weight:600;letter-spacing:-.06em;line-height:1}
+.calc p{color:rgba(243,241,236,.82)}
+.calc small{color:rgba(243,241,236,.6);font-size:13px}
+@media(max-width:800px){.meta-q{grid-template-columns:minmax(0,1fr)}}
+.sig-cal{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:start}
+.sig-cal p{color:rgba(232,229,223,.7);margin-top:18px;max-width:36ch}
+.cal-caja{background:var(--piedra);color:var(--tinta);border-radius:30px;padding:clamp(20px,2.6vw,30px);min-height:200px}
+.nota-p{font-size:13px;color:var(--suave);background:var(--papel);border-radius:12px;padding:10px 12px}
+@media(max-width:900px){.sig-cal{grid-template-columns:minmax(0,1fr)}}
+.rutas{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:14px}
+.ruta-c{border-radius:28px;padding:clamp(24px,3vw,36px);display:grid;gap:14px;align-content:start}
+.ruta-c.com{background:var(--tinta);color:var(--piedra)}
+.ruta-c.com p{color:rgba(232,229,223,.72)}
+.ruta-c.pk{background:var(--blanco)}
+.ruta-c.pk p{color:var(--suave)}
+.ruta-c .monto{font-size:clamp(2.4rem,2rem + 1.4vw,3.4rem);font-weight:600;letter-spacing:-.05em;line-height:1}
+.ruta-c .monto small{display:block;font-size:14px;font-weight:400;letter-spacing:0;margin-top:8px;opacity:.65}
+.ruta-c .btn{justify-self:start}
+@media(max-width:800px){.rutas{grid-template-columns:minmax(0,1fr)}}
+.guarda{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--blanco);border-radius:22px;padding:18px 22px}
+.guarda p{color:var(--suave);font-size:15px}
+.guarda button{font:inherit;font-weight:500;border:0;border-radius:999px;min-height:46px;padding:0 20px;background:var(--piedra2);color:var(--tinta);cursor:pointer}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cc" viewBox="0 0 100 100"><rect x="31" y="10" width="14" height="54" rx="7" transform="rotate(-9 38 60)"/><rect x="55" y="10" width="14" height="54" rx="7" transform="rotate(9 62 60)"/><rect x="12" y="54" width="76" height="34" rx="17"/></symbol>
+  <symbol id="fl" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ok" viewBox="0 0 12 12"><path d="M2.5 6.2 5 8.5l4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav"><div class="w"><div class="bar">
+  <a class="logo" href="aplica.html"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></a>
+</div></div></header>
+
+<main>
+<div class="w" id="ej-w" hidden><div class="ejemplo"><span>Así se ve un reporte. Este es un ejemplo con datos inventados.</span><a href="aplica.html#aplicar">Saca el tuyo gratis →</a></div></div>
+
+<section class="rh" id="inicio">
+  <div class="w">
+    <div data-revelar>
+      <span class="eti"><i></i>Tu Sueño Score</span>
+      <h1 style="margin-top:18px">Hola, <em class="s" id="nombre">Dueño del sueño</em>.</h1>
+      <p class="l" id="lectura"></p>
+    </div>
+    <div class="medidor" data-revelar style="transition-delay:.1s">
+      <svg class="deco" fill="#E8E5DF" viewBox="0 0 100 100" aria-hidden="true"><use href="#cc"/></svg>
+      <div class="anillo"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="fondo" cx="60" cy="60" r="52"/><circle class="arco" id="arco" cx="60" cy="60" r="52"/></svg><div class="num"><b id="pct">0%</b><span>Sueño Score</span></div></div>
+      <span class="nv" id="nivel"></span>
+      <small>15 respuestas · 5 áreas</small>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="areas" style="padding-top:clamp(40px,6vw,70px)">
+  <div class="w">
+    <div class="cabeza">
+      <div data-revelar><span class="eti"><i></i>Por área</span><h2 style="margin-top:18px">Dónde estás <em class="s">hoy.</em></h2></div>
+      <p data-revelar>Cada área va de 0 a 3.<br>Las dos más bajas son las que movería primero.</p>
+    </div>
+    <div class="areas" id="lista-areas"></div>
+  </div>
+</section>
+
+<section class="sec" id="consejos" style="padding-top:0">
+  <div class="w">
+    <div class="cabeza">
+      <div data-revelar><span class="eti"><i></i>Qué mover primero</span><h2 style="margin-top:18px">Tus dos <em class="s">palancas.</em></h2></div>
+      <p data-revelar>Salen de lo que contestaste que no.<br>Empieza por la primera esta misma semana.</p>
+    </div>
+    <div class="consejos" id="lista-consejos"></div>
+  </div>
+</section>
+
+<section class="sec" id="meta" style="padding-top:0">
+  <div class="w meta-q" id="meta-q"></div>
+</section>
+
+<section class="sec osc" id="siguiente" hidden>
+  <div class="w sig-cal">
+    <div data-revelar>
+      <span class="eti"><i></i>Calificas</span>
+      <h2 style="margin-top:18px">Tu consultoría gratis de 21 <em class="s">minutos.</em></h2>
+      <p>Con Salomón, del equipo, por videollamada.<br>Vemos cómo vas a recuperar tu inversión y transformar tu negocio, con tu reporte en la mano.<br>No garantizamos resultados: si no te conviene, te lo decimos.</p>
+    </div>
+    <div class="cal-caja" data-revelar id="cal"><p class="nota-p">Vista previa: el calendario de 21 minutos todavía no está conectado.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="rutas" hidden>
+  <div class="w">
+    <div class="cabeza">
+      <div data-revelar><span class="eti"><i></i>Tu siguiente paso</span><h2 style="margin-top:18px">Empieza <em class="s">gratis.</em></h2></div>
+      <p data-revelar>Entra a la comunidad con tu Sueño Score.<br>Ahí están las clases gratis de los martes.</p>
+    </div>
+    <div class="rutas">
+      <article class="ruta-c com" data-revelar>
+        <span class="eti" style="color:rgba(232,229,223,.6)"><i style="background:var(--lavanda)"></i>Comunidad gratis</span>
+        <h3 style="font-size:clamp(1.6rem,1.3rem + 1vw,2.2rem)">Tu bienvenida, con tu score.</h3>
+        <p>Clases en vivo, retos de 33 días y gente que está armando su negocio como tú.</p>
+        <a class="btn lav" id="btn-com" href="https://comunidad.happpy.mba">Entrar a la comunidad gratis <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a>
+      </article>
+      <article class="ruta-c pk" data-revelar style="transition-delay:.08s">
+        <span class="eti"><i></i>Pack de Tools</span>
+        <div class="monto">US$111<small>un solo pago</small></div>
+        <p>Las herramientas con las que armamos los negocios de Dreamcubator, para avanzar por tu cuenta desde hoy.</p>
+        <a class="btn claro" href="pack.html">Ver el pack <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding:0 0 60px" id="guardar">
+  <div class="w"><div class="guarda" data-revelar><p>Esta liga es tu reporte.<br>También te la mandamos por WhatsApp y correo.</p><button type="button" id="copiar">Copiar mi liga</button></div></div>
+</section>
+</main>
+
+<footer><div class="w">
+  <div><span class="logo" style="padding:0;margin-bottom:12px"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></span><p>Sigue al conejo blanco.</p></div>
+  <p class="legal">Dreamcubator y sueñOS.io son de Happpy.<br>El Sueño Score es una guía, no un diagnóstico profesional.<br>No prometemos ingresos ni resultados.<br>No hacemos reembolsos.<br>Precios en dólares (USD).<br>Para mayores de 18 años.</p>
+</div></footer>
+
+<div class="fijo" id="fijo"><a class="btn" id="fijo-a" href="#siguiente">Agendar mi consultoría gratis <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a></div>
+
+<script src="config.js"></script>
+<script src="score-datos.js"></script>
+<script>
+(()=>{
+const D=window.DREAM||{},S=window.SCORE;
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let d=S.dec(location.hash.slice(1)),ejemplo=false;
+if(!d||typeof d.r!=="string"||d.r.length!==15){ejemplo=true;d={n:"Ana",r:"110100010001000",v:1,t:450,m:"Tener 10 pacientes nuevos al mes sin vivir en Instagram",f:0,p:0,i:1,x:""};}
+if(ejemplo){document.getElementById("ej-w").hidden=false;document.getElementById("inicio").classList.add("con-ej");}
+const r=d.r.split("").map(Number),pts=r.reduce((a,b)=>a+b,0),pct=Math.round(pts/15*100),nivel=S.nivel(pct),cal=S.califica(d);
+const porArea=S.areas.map((a,ai)=>({a,ai,v:r.slice(ai*3,ai*3+3).reduce((x,y)=>x+y,0)}));
+const bajas=[...porArea].sort((x,y)=>x.v-y.v||x.ai-y.ai).slice(0,2);
+const nombre=(d.n||"").split(" ")[0]||"Dueño del sueño";
+document.title=`${nombre}, tu Sueño Score: ${pct}% · Dreamcubator`;
+document.getElementById("nombre").textContent=nombre;
+const lect={alto:"Tu negocio ya tiene buena base.<br>Lo que sigue es que funcione todos los días sin depender de ti.",medio:"Tienes piezas que ya funcionan.<br>Si conectas las que faltan, todo empieza a sumar.",bajo:"Estás al principio, y eso tiene una ventaja: puedes armarlo bien desde el inicio.<br>Empieza por tus dos palancas."};
+document.getElementById("lectura").innerHTML=lect[nivel]+`<br>Tu área más fuerte es <b>${esc([...porArea].sort((x,y)=>y.v-x.v||x.ai-y.ai)[0].a.nombre)}</b>.`;
+document.getElementById("nivel").textContent={alto:"Nivel alto",medio:"Nivel medio",bajo:"Nivel inicial"}[nivel];
+const color=v=>v<=1?"var(--rojo)":v===2?"var(--ambar)":"var(--verde)";
+document.getElementById("lista-areas").innerHTML=porArea.map(({a,v})=>`<div class="fila-a" data-revelar><h3>${esc(a.nombre)}${bajas.some(b=>b.a===a)?'<span class="pri">mover primero</span>':""}</h3><div class="seg" aria-hidden="true">${[0,1,2].map(k=>`<i style="${k<v?`background:${color(v)}`:""}"></i>`).join("")}</div><span class="pt" aria-label="${v} de 3">${v}/3</span></div>`).join("");
+const consejos=b=>{const t=b.a.q.filter((q,qi)=>r[b.ai*3+qi]===0).map(q=>q[1]);return t.length?t:["Esta área va bien. Mantén lo que ya haces y mídelo cada 33 días."];};
+document.getElementById("lista-consejos").innerHTML=bajas.map((b,i)=>`<article class="con" data-revelar style="transition-delay:${i*.08}s"><span class="k">0${i+1}</span><h3 style="font-size:clamp(1.4rem,1.2rem + .8vw,1.9rem)">${esc(b.a.nombre)} · ${b.v}/3</h3><ul data-area="${b.a.id}">${consejos(b).map(c=>`<li><i><svg width="12" height="12"><use href="#ok"/></svg></i><span>${esc(c)}</span></li>`).join("")}</ul></article>`).join("");
+/* consejos escritos por la IA, cuando el servicio esté conectado */
+if(D.consejosEndpoint&&!ejemplo){fetch(D.consejosEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({areas:porArea.map(x=>({area:x.a.nombre,puntos:x.v})),si_no:d.r,meta:d.m,ticket_usd:d.t||null,freno:S.frenos[d.f],bajas:bajas.map(b=>b.a.id)})}).then(x=>x.ok?x.json():null).then(j=>{if(!j||!Array.isArray(j.consejos))return;j.consejos.forEach(c=>{const ul=document.querySelector(`ul[data-area="${c.area}"]`);if(ul&&Array.isArray(c.textos))ul.innerHTML=c.textos.map(t=>`<li><i><svg width="12" height="12"><use href="#ok"/></svg></i><span>${esc(t)}</span></li>`).join("");});}).catch(()=>{});}
+let mq="";
+if(d.m)mq+=`<div class="cita" data-revelar><span class="eti"><i></i>Tu meta a 99 días</span><q>${esc(d.m)}</q></div>`;
+if(d.t>0){const n=Math.ceil(3333/d.t);mq+=`<div class="calc" data-revelar style="transition-delay:.08s"><span class="eti" style="color:rgba(243,241,236,.7)"><i style="background:var(--lavanda)"></i>Para recuperar US$3,333</span><b class="n">${n} cliente${n===1?"":"s"}</b><p>de US$${d.t.toLocaleString("en-US")} en 99 días recuperan la inversión del programa.</p><small>Es un cálculo con tu precio, no una promesa.</small></div>`;}
+if(mq)document.getElementById("meta-q").innerHTML=mq;else document.getElementById("meta").remove();
+const fijoA=document.getElementById("fijo-a");
+if(cal){document.getElementById("siguiente").hidden=false;if(D.calendario21)document.getElementById("cal").innerHTML=`<iframe src="${D.calendario21}" title="Agenda tu consultoría de 21 minutos" style="width:100%;min-height:620px;border:0;border-radius:18px;background:#fff"></iframe>`;}
+else{document.getElementById("rutas").hidden=false;if(D.comunidad)document.getElementById("btn-com").href=D.comunidad;fijoA.href=document.getElementById("btn-com").href;fijoA.firstChild.textContent="Entrar a la comunidad gratis ";}
+document.getElementById("copiar").onclick=e=>{const b=e.currentTarget;(navigator.clipboard?navigator.clipboard.writeText(location.href):Promise.reject()).then(()=>{b.textContent="Liga copiada";}).catch(()=>{b.textContent="Copia la liga del navegador";});};
+const arco=document.getElementById("arco"),C=2*Math.PI*52;arco.style.strokeDasharray=C;arco.style.strokeDashoffset=C;
+const pctEl=document.getElementById("pct"),red=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const anima=()=>{arco.style.strokeDashoffset=C*(1-pct/100);if(red){pctEl.textContent=pct+"%";return;}const t0=performance.now();const paso=t=>{const k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,4);pctEl.textContent=Math.round(pct*e)+"%";if(k<1)requestAnimationFrame(paso);};requestAnimationFrame(paso);};
+setTimeout(anima,250);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target);}}),{threshold:.15});
+document.querySelectorAll("[data-revelar]").forEach(el=>io.observe(el));
+const fijo=document.getElementById("fijo");const vis={inicio:true,siguiente:false,rutas:false};
+const fio=new IntersectionObserver(es=>{es.forEach(e=>vis[e.target.id]=e.isIntersecting);fijo.classList.toggle("ver",!vis.inicio&&!vis.siguiente&&!vis.rutas);});
+["inicio","siguiente","rutas"].forEach(id=>fio.observe(document.getElementById(id)));
+const dl=o=>(window.dataLayer=window.dataLayer||[]).push(o);
+if(!ejemplo){dl({event:"score_reporte_visto",score:pct,nivel,califica:cal});if(typeof fbq==="function")fbq("trackCustom","ScoreReporte",{score:pct,califica:cal});}
+const vistas=new Set();
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id||"seccion";window.dispatchEvent(new CustomEvent("escena:cambio",{detail:{pagina:"score",escena:id}}));if(vistas.has(id))return;vistas.add(id);dl({event:"escena_cambio",pagina:"score",escena:id});}),{threshold:.4});
+document.querySelectorAll("main>section:not([hidden])").forEach(s=>sio.observe(s));
+})();
+</script>
+</body>
+</html>
