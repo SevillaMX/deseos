@@ -4,6 +4,8 @@ window.DREAM = {
   formAplicar: "",      // formulario nativo de GHL (iframe). Si existe, sustituye a la aplicación de muestra
   calendario21: "",     // calendario de 21 minutos de Salomón (GHL). Se abre al terminar la aplicación
   packTools: "",        // checkout PayPal del pack de Tools, US$111 pago único (solo tras consultoría sin cierre)
+  webinarVivo: "",      // sala en vivo de los martes 6 pm CDMX
+  webinar24: "",        // video grabado del webinar, siempre disponible (sale de la masterclass del 15)
   plan33: "",           // checkout PayPal de Tu plan de 99 días, US$33 (página de gracias del registro)
   plan33mas22: "",      // checkout PayPal del plan US$33 + Perfil que vende US$22 = US$55, mismo pago
   comunidad:"https://comunidad.happpy.mba", consejosEndpoint:"", leadEndpoint: "/_api/hub/lead",
