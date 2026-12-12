@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ya estás dentro · Dreamcubator by Happpy</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="Ya estás dentro de la comunidad y la clase. Llega con tu plan de 99 días: US$33, un solo pago.">
-<meta name="claude:search" content="Página de gracias del registro gratis a la comunidad y la clase de Dreamcubator by Happpy. Confirma el registro y ofrece de inmediato Tu plan de 99 días por 33 dólares en un solo pago, con una casilla para sumar Perfil que vende por 22 dólares en el mismo pago. Incluye lo que trae cada uno, dos futuros, preguntas frecuentes y cierre.">
+<meta name="description" content="Ya estás dentro de la comunidad y la clase. Solo en esta página: el pack de Tools de US$111 a la mitad, US$55 en un solo pago.">
+<meta name="claude:search" content="Página de gracias del registro gratis a la comunidad y la clase de Dreamcubator by Happpy. Confirma el registro y ofrece de inmediato el pack de Tools de 111 dólares al 50%, solo en esa página: parte 1 por 33 dólares y una casilla para sumar la parte 2, Perfil que vende, por 22 dólares en el mismo pago. Incluye lo que trae cada uno, dos futuros, preguntas frecuentes y cierre.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -52,6 +52,9 @@
 .incl article.extra{background:var(--tinta);color:var(--piedra)}
 .incl article.extra p{color:rgba(232,229,223,.7)}
 .incl article.extra .chip-p{border-color:rgba(232,229,223,.35);color:rgba(232,229,223,.7)}
+.ancla{font-size:14px;color:rgba(232,229,223,.66);margin-bottom:-8px}
+.ancla s,.total s{color:rgba(232,229,223,.5);font-weight:400}
+.solo{font-size:13px;color:var(--lavanda);margin-top:-6px}
 .futuros2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 .futuros2 div{border-radius:26px;padding:28px;box-shadow:inset 0 0 0 1px var(--linea)}
 .futuros2 .si{background:var(--purpura);color:#F3F1EC;box-shadow:none}
@@ -77,23 +80,25 @@
   <div class="w"><div class="aviso" data-revelar><span class="cap"><svg width="16" height="16" style="color:#fff"><use href="#ok"/></svg></span><div><b>Ya estás dentro: tu lugar en la comunidad y en la clase.</b><span>Te mandamos la liga por correo y por WhatsApp.</span></div></div></div>
   <div class="ph"><div class="w">
     <div data-revelar>
-      <span class="eti"><i></i>Antes de la clase · un solo pago</span>
+      <span class="eti"><i></i>50% de descuento · solo en esta página</span>
       <h1 style="margin-top:18px">Llega a la clase con tu <em class="s">plan.</em></h1>
-      <p class="l">Tu Sueño Score completo, tu oferta y tu plan de 99 días, armados contigo por la IA antes del martes.<br>Así en la clase ya no empiezas de cero: aplicas.</p>
+      <p class="l">Es nuestro pack de Tools de US$111, y solo en esta página te lo dejamos a la mitad.<br>Tu Sueño Score completo, tu oferta, tu plan de 99 días y tus perfiles, armados contigo por la IA antes del martes.<br>Así en la clase ya no empiezas de cero: aplicas.</p>
     </div>
     <div class="oferta" data-revelar style="transition-delay:.1s">
       <svg class="deco" fill="#E8E5DF" viewBox="0 0 100 100" aria-hidden="true"><use href="#cc"/></svg>
-      <span class="tg">Tu plan de 99 días</span>
-      <div class="monto">US$33<small>un solo pago · sin mensualidades</small></div>
+      <span class="tg">Pack de Tools · 50% solo aquí</span>
+      <div class="ancla">Precio normal del pack: <s>US$111</s></div>
+      <div class="monto">US$33<small>Parte 1: tu plan de 99 días · un solo pago</small></div>
       <ul>
         <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Sueño Score completo: tu puntaje en 5 áreas y qué mover primero</li>
         <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Offer Designer: tu oferta, tu precio y tus niveles</li>
         <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Tu plan de 99 días, semana por semana</li>
         <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>La repetición de la masterclass</li>
       </ul>
-      <label class="bump"><input type="checkbox" id="bump"><div><b>Sí, agrega Perfil que vende por +US$22</b><span>Profile Optimizer: foto, bio, ligas y llamada a la acción de tus perfiles, listos para vender. En el mismo pago.</span></div></label>
-      <div class="total"><span>Total, un solo pago</span><b id="total">US$33</b></div>
-      <p class="pend">PEPE: confirmar contenido y precios (propuesta: US$33 Tu plan de 99 días + US$22 Perfil que vende).</p>
+      <label class="bump"><input type="checkbox" id="bump"><div><b>Sí, completa mi pack con Perfil que vende por +US$22</b><span>Parte 2, Profile Optimizer: foto, bio, ligas y llamada a la acción de tus perfiles, listos para vender. En el mismo pago, y te llevas el pack completo a la mitad.</span></div></label>
+      <div class="total"><span>Total, un solo pago</span><b><s id="tachado" hidden>US$111</s> <span id="total">US$33</span></b></div>
+      <p class="solo">El 50% solo aplica en esta página. Después, el pack completo cuesta US$111.</p>
+      <p class="pend">PEPE: confirmar qué va en cada parte (propuesta: parte 1 US$33 = Sueño Score completo, Offer Designer, plan de 99 días y repetición; parte 2 US$22 = Profile Optimizer).</p>
       <a class="btn lav" id="pagar" href="#"><span class="mt">Quiero mi plan, US$33</span> <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a>
       <p class="no"><a id="no-gracias" href="https://comunidad.happpy.mba">No, gracias, me voy a la comunidad</a></p>
     </div>
@@ -103,14 +108,14 @@
 <section class="sec" id="incluye" style="padding-top:clamp(60px,8vw,110px)">
   <div class="w">
     <div class="cabeza">
-      <div data-revelar><span class="eti"><i></i>Lo que te llevas</span><h2 style="margin-top:18px">Tu plan, antes del <em class="s">martes.</em></h2></div>
+      <div data-revelar><span class="eti"><i></i>Lo que te llevas</span><h2 style="margin-top:18px">El pack completo, a la <em class="s">mitad.</em></h2></div>
       <p data-revelar>Cada una te hace preguntas sencillas y la IA arma el resultado contigo.<br>No necesitas saber de tecnología.</p>
     </div>
     <div class="incl">
       <article data-revelar><span class="ic" style="background:#E6DEF2"><svg width="22" height="22" fill="#503578" viewBox="0 0 100 100"><use href="#cc"/></svg></span><h3>Sueño Score completo</h3><p>Tu puntaje en 5 áreas, con lo que conviene mover primero en tu negocio.</p></article>
       <article data-revelar style="transition-delay:.06s"><span class="ic" style="background:#D7E6E2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#174B49" stroke-width="2" stroke-linecap="round"><path d="M4 18l5-6 4 3 7-9"/></svg></span><h3>Offer Designer</h3><p>Tu cliente ideal, tu promesa, tu precio con margen real y tus niveles.</p></article>
       <article data-revelar style="transition-delay:.12s"><span class="ic" style="background:#EFE6D6"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A6440" stroke-width="2" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><h3>Plan de 99 días</h3><p>De tu meta a tu semana: qué hacer cada lunes y qué número mirar.</p><span class="chip-p">por confirmar</span></article>
-      <article class="extra" data-revelar style="transition-delay:.18s"><span class="ic" style="background:rgba(232,229,223,.12)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9B8E3" stroke-width="2"><circle cx="12" cy="9" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><h3>+ Perfil que vende</h3><p>Opcional, +US$22 en el mismo pago: tus perfiles listos para vender.</p><span class="chip-p">casilla al pagar</span></article>
+      <article class="extra" data-revelar style="transition-delay:.18s"><span class="ic" style="background:rgba(232,229,223,.12)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9B8E3" stroke-width="2"><circle cx="12" cy="9" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><h3>+ Perfil que vende</h3><p>Parte 2, +US$22 en el mismo pago: tus perfiles listos para vender.</p><span class="chip-p">casilla al pagar</span></article>
     </div>
   </div>
 </section>
@@ -128,8 +133,9 @@
   <div class="w faq">
     <div data-revelar><span class="eti"><i></i>Preguntas</span><h2 style="margin-top:18px">Antes de <em class="s">decidir.</em></h2></div>
     <div data-revelar>
-      <details><summary>¿Es un pago único?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Sí.<br>US$33 una sola vez, o US$55 si agregas Perfil que vende.<br>Sin mensualidades.</p></details>
+      <details><summary>¿Es un pago único?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Sí.<br>US$33 una sola vez, o US$55 por el pack completo.<br>Sin mensualidades.</p></details>
       <details><summary>¿Cómo entro?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Al pagar te llega tu acceso por correo y por WhatsApp.<br>Puedes empezar hoy mismo.</p></details>
+      <details><summary>¿Por qué aquí cuesta la mitad?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Es el mismo pack de Tools de US$111, partido en dos.<br>Solo en esta página lo dejamos en US$55, para que llegues a la clase con tu plan.<br>Después cuesta US$111.</p></details>
       <details><summary>¿Necesito comprarlo para ir a la clase?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No.<br>La clase y la comunidad son gratis.<br>El plan es para quien quiere llegar con su negocio ya armado.</p></details>
       <details><summary>¿Puedo aplicar a Studio o Startup después?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Sí, cuando quieras.<br>La Cohort 01 de Startup cierra el viernes 8 de enero.</p></details>
       <details><summary>¿Y si no me sirve?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No hacemos reembolsos.<br>Por eso entras al instante y lo pruebas hoy mismo con tu propio negocio.</p></details>
@@ -141,7 +147,7 @@
   <div class="w">
     <div class="cierre" data-revelar>
       <svg class="conejo-g" fill="#F3F1EC" aria-hidden="true" viewBox="0 0 100 100"><use href="#cc"/></svg>
-      <div><span class="eti" style="color:rgba(243,241,236,.7)"><i style="background:#C9B8E3"></i>Mi sueño es hacer el tuyo realidad</span><h2 style="margin-top:18px">Tu sueño ya esperó <em class="s">suficiente.</em></h2><p>Llega a la clase con tu plan.<br>Un solo pago de US$33.</p></div>
+      <div><span class="eti" style="color:rgba(243,241,236,.7)"><i style="background:#C9B8E3"></i>Mi sueño es hacer el tuyo realidad</span><h2 style="margin-top:18px">Tu sueño ya esperó <em class="s">suficiente.</em></h2><p>El pack de US$111 a la mitad, solo en esta página.<br>Un solo pago.</p></div>
       <div><a class="btn lav" href="#inicio">Quiero mi plan, US$33 <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a></div>
     </div>
   </div>
@@ -163,7 +169,8 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll("[data-revelar]").forEach(el=>io.observe(el));
 const bump=document.getElementById("bump"),pagar=document.getElementById("pagar"),total=document.getElementById("total");
 if(D.comunidad)document.getElementById("no-gracias").href=D.comunidad;
-const liga=()=>{const con=bump.checked,u=con?D.plan33mas22:D.plan33,m=con?"US$55":"US$33";total.textContent=m;pagar.querySelector(".mt").textContent="Quiero mi plan, "+m;if(u){pagar.href=u;pagar.rel="noopener";pagar.removeAttribute("aria-disabled");pagar.title="";}else{pagar.href="#";pagar.setAttribute("aria-disabled","true");pagar.title="Liga de pago pendiente";}};
+const tachado=document.getElementById("tachado");
+const liga=()=>{const con=bump.checked,u=con?D.plan33mas22:D.plan33,m=con?"US$55":"US$33";total.textContent=m;tachado.hidden=!con;pagar.querySelector(".mt").textContent=(con?"Quiero mi pack, ":"Quiero mi plan, ")+m;if(u){pagar.href=u;pagar.rel="noopener";pagar.removeAttribute("aria-disabled");pagar.title="";}else{pagar.href="#";pagar.setAttribute("aria-disabled","true");pagar.title="Liga de pago pendiente";}};
 bump.addEventListener("change",()=>{liga();(window.dataLayer=window.dataLayer||[]).push({event:"bump_cambio",bump:bump.checked});});
 pagar.addEventListener("click",e=>{if(pagar.getAttribute("aria-disabled")){e.preventDefault();return;}(window.dataLayer=window.dataLayer||[]).push({event:"checkout_plan33",bump:bump.checked});if(typeof fbq==="function")fbq("track","InitiateCheckout",{value:bump.checked?55:33,currency:"USD"});});
 liga();
