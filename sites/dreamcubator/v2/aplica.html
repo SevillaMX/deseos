@@ -326,7 +326,7 @@ f.addEventListener("submit",async e=>{
   const d=Object.fromEntries(new FormData(f).entries());
   sig.disabled=true;
   let dev="";try{dev=localStorage.getItem("dc_device")||"";if(!dev){dev="ap-"+Math.random().toString(36).slice(2);localStorage.setItem("dc_device",dev);}}catch(_){dev="ap-"+Date.now();}
-  try{await fetch(D.leadEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({herramienta:"aplicacion-1111",nombre:d.nombre,contacto:d.whatsapp,device:dev,respuestas:d})});}catch(_){}
+  try{await fetch(D.leadEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({herramienta:"aplicacion-1111",nombre:d.nombre,contacto:d.whatsapp,device:dev,respuestas:Object.assign({inversion:d.camino},d)})});}catch(_){}
   (window.dataLayer=window.dataLayer||[]).push({event:"aplicacion_enviada",camino:d.camino});
   if(typeof fbq==="function")fbq("track","SubmitApplication",{camino:d.camino});
   if(d.camino==="No por ahora"){location.href="pack.html";return;}
