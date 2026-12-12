@@ -15,7 +15,7 @@ if (pie) pie.outerHTML = `<footer><div class="wrap">
   <div><h4>Dreamcubator</h4><ul><li><a href="index.html">La incubadora</a></li><li><a href="grand-opening.html">Grand Opening</a></li><li><a href="index.html#cohort">Cohort 01</a></li></ul></div>
   <div><h4>sueñOS.io</h4><ul><li><a href="suenos.html">El sistema operativo</a></li><li><a href="aplicar.html">Studio y Startup</a></li><li><a href="herramientas.html">Herramientas</a></li></ul></div>
   <div><h4>Happpy</h4><ul><li><a href="${D.comunidad}">Comunidad (Social)</a></li><li><a href="grand-opening.html">Clases gratis en vivo</a></li></ul></div>
-  <p class="legal">Dreamcubator y sueñOS.io son de Happpy. Dreamcubator no promete ingresos ni resultados. Pagar desbloquea herramientas y acompañamiento; el trabajo y los resultados son tuyos. Precios en pesos mexicanos (MXN). Dreamcubator no es un posgrado ni un programa con validez oficial. Para mayores de 18 años.</p>
+  <p class="legal">Dreamcubator y sueñOS.io son de Happpy. Dreamcubator no promete ingresos ni resultados. Pagar desbloquea herramientas y acompañamiento; el trabajo y los resultados son tuyos. Precios en dólares (USD), cada 33 días. Dreamcubator no es un posgrado ni un programa con validez oficial. Para mayores de 18 años.</p>
 </div></footer>`;
 document.querySelectorAll(".conejo").forEach(el => el.innerHTML = CONEJO);
 

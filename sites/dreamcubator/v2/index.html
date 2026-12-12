@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dreamcubator</title>
+<meta name="description" content="Convierte tu sueño en un plan de negocio. Clase gratis en vivo, martes 15 de diciembre, 6 pm CDMX. Dreamcubator by Happpy.">
+<meta name="claude:search" content="Página de inicio premium de Dreamcubator by Happpy, versión 2. Fondo piedra cálida, púrpura real mate y petróleo, tipografía Geist con remates en Instrument Serif. Hero con ventana del producto sueñOS.io con datos de ejemplo, escena de lo que está en juego, la píldora morada, método Sueña Diseña Construye con un camino que se dibuja, bento de las 5 S, precios, calendario de la Cohort 01, preguntas y cierre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* IDEA: una cápsula con orejas (el conejo blanco) recorre el camino del sueño al plan.
+   Piedra cálida + púrpura real mate + petróleo; Geist con una palabra en Instrument Serif por escena. */
+:root{
+  --piedra:#E8E5DF;--piedra2:#DDD9D1;--papel:#F3F1EC;--blanco:#FBFAF7;
+  --tinta:#151D2B;--suave:rgba(21,29,43,.64);--linea:rgba(21,29,43,.11);
+  --purpura:#503578;--purpura2:#3E2860;--petroleo:#174B49;--grafito:#1B2029;--noche:#121722;
+  --lavanda:#C9B8E3;--arena:#D8C7A6;--verde:#3E8E6C;
+  --t:"Geist",system-ui,sans-serif;--s:"Instrument Serif",Georgia,serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--piedra);color:var(--tinta);font:17px/1.55 var(--t);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+em.s{font-family:var(--s);font-style:italic;font-weight:400;letter-spacing:-.01em}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1;text-wrap:balance}
+h1{font-size:clamp(3rem,1.6rem + 5.4vw,6.4rem);letter-spacing:-.05em;line-height:.94}
+h2{font-size:clamp(2.2rem,1.4rem + 3.2vw,4.4rem);letter-spacing:-.045em;line-height:.98}
+h3{font-size:clamp(1.25rem,1.1rem + .5vw,1.6rem);letter-spacing:-.025em;line-height:1.1}
+p{text-wrap:pretty}
+.eti{font-size:13px;font-weight:500;letter-spacing:.02em;color:var(--suave);display:inline-flex;align-items:center;gap:8px}
+.eti i{width:6px;height:6px;border-radius:50%;background:var(--purpura);display:inline-block}
+.osc .eti{color:rgba(232,229,223,.6)}.osc .eti i{background:var(--lavanda)}
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;background:var(--purpura);color:#F3F1EC;font-weight:500;font-size:16px;letter-spacing:-.01em;transition:transform .25s var(--ease),background .25s;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 10px 24px -14px rgba(80,53,120,.8);white-space:nowrap;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{background:var(--purpura2)}
+.btn:active{transform:scale(.97)}
+.btn .fl{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(243,241,236,.16);margin-right:-12px;transition:transform .3s var(--ease)}
+.btn:hover .fl{transform:translateX(3px)}
+.btn.claro{background:var(--papel);color:var(--tinta);box-shadow:inset 0 0 0 1px var(--linea)}
+.btn.claro .fl{background:var(--piedra2)}
+.btn.lav{background:var(--lavanda);color:var(--tinta);box-shadow:none}
+.btn.lav .fl{background:rgba(21,29,43,.1)}
+.btn.chico{min-height:44px;padding:0 18px;font-size:15px}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:2px solid var(--purpura);outline-offset:3px}
+/* nav */
+.nav{position:fixed;top:14px;left:0;right:0;z-index:50}
+.nav .w{display:flex;align-items:center;gap:14px}
+.nav .bar{display:flex;align-items:center;gap:6px;background:rgba(243,241,236,.82);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-radius:999px;padding:6px;box-shadow:inset 0 0 0 1px var(--linea),0 10px 30px -18px rgba(21,29,43,.3);width:100%}
+.logo{display:flex;align-items:center;gap:10px;padding:0 10px 0 6px;font-weight:600;letter-spacing:-.03em;font-size:18px;margin-right:auto}
+.logo .cap{width:34px;height:34px;border-radius:12px;background:var(--tinta);display:grid;place-items:center}
+.logo .cap svg{width:22px;height:22px}
+.logo small{font-weight:500;font-size:12px;color:var(--suave);letter-spacing:0}
+.nav ul{display:flex;list-style:none;padding:0;gap:2px}
+.nav ul a{display:block;padding:10px 14px;border-radius:999px;font-size:15px;color:var(--suave);font-weight:500}
+.nav ul a:hover{background:rgba(21,29,43,.06);color:var(--tinta)}
+@media(max-width:900px){.nav ul{display:none}}
+@media(max-width:640px){.nav .logo small{display:none}.pase{font-size:13px}.pase span.lg{display:none}.pase span.ct{display:inline}}
+/* hero */
+.hero{padding:132px 0 40px;position:relative}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr);gap:48px}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:end}
+.pase{display:inline-flex;align-items:center;gap:10px;background:var(--papel);border-radius:999px;padding:6px 14px 6px 6px;box-shadow:inset 0 0 0 1px var(--linea);font-size:14px;font-weight:500;margin-bottom:26px}
+.pase .ct{display:none}
+.pase b{white-space:nowrap;background:var(--tinta);color:var(--piedra);border-radius:999px;padding:4px 10px;font-weight:500;font-size:12px;display:inline-flex;align-items:center;gap:6px}
+.pase b i{width:6px;height:6px;border-radius:50%;background:#7FD1A8;animation:late 1.6s ease-in-out infinite}
+@keyframes late{50%{opacity:.3}}
+.hero h1 em{color:var(--purpura)}
+.hero-der p{font-size:clamp(1.05rem,1rem + .3vw,1.2rem);color:var(--suave);max-width:40ch}
+.hero-der .acc{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;align-items:center}
+.reloj{display:flex;gap:6px;margin-top:22px}
+.reloj div{background:var(--papel);border-radius:14px;padding:10px 12px;min-width:64px;box-shadow:inset 0 0 0 1px var(--linea)}
+.reloj b{display:block;font-size:24px;font-weight:600;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1}
+.reloj span{font-size:11px;color:var(--suave)}
+@media(max-width:900px){.hero-top{grid-template-columns:minmax(0,1fr)}}
+/* ventana del producto */
+.ventana{position:relative;border-radius:30px;background:var(--grafito);padding:10px;box-shadow:0 40px 80px -40px rgba(21,29,43,.55),0 0 0 1px rgba(21,29,43,.06)}
+.ventana .barra{display:flex;align-items:center;gap:7px;padding:6px 10px 12px}
+.ventana .barra i{width:10px;height:10px;border-radius:50%;background:#3A404B}
+.ventana .barra span{margin-left:10px;font-size:12px;color:rgba(232,229,223,.5);background:#262B34;border-radius:999px;padding:4px 12px}
+.app{background:var(--piedra);border-radius:22px;padding:18px;display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,.8fr);gap:14px;min-height:460px}
+.app .lado{background:var(--tinta);border-radius:18px;padding:16px;color:var(--piedra);display:flex;flex-direction:column;gap:4px;font-size:14px}
+.app .lado .mi{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:14px}
+.app .lado .mi .cap{width:26px;height:26px;border-radius:9px;background:var(--purpura);display:grid;place-items:center}
+.app .lado .mi svg{width:16px}
+.app .lado a{padding:8px 10px;border-radius:10px;color:rgba(232,229,223,.66);display:flex;justify-content:space-between}
+.app .lado a.on{background:rgba(232,229,223,.1);color:var(--piedra)}
+.app .lado a em{font-style:normal;font-size:11px;background:var(--lavanda);color:var(--tinta);border-radius:999px;padding:1px 7px}
+.app .lado .s5{margin-top:auto;display:grid;gap:6px;font-size:12px;color:rgba(232,229,223,.55)}
+.app .lado .s5 div{display:flex;align-items:center;gap:8px}
+.app .lado .s5 i{width:8px;height:8px;border-radius:3px}
+.tarj{background:var(--blanco);border-radius:18px;padding:16px;box-shadow:0 1px 0 rgba(21,29,43,.04),0 10px 28px -16px rgba(21,29,43,.25)}
+.col{display:grid;gap:14px;align-content:start}
+.saludo{font-size:28px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.saludo small{display:block;font-size:13px;font-weight:400;color:var(--suave);letter-spacing:0;margin-top:6px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kpis div{background:var(--papel);border-radius:14px;padding:12px}
+.kpis b{font-size:22px;letter-spacing:-.04em;font-weight:600;display:block;line-height:1}
+.kpis span{font-size:11.5px;color:var(--suave)}
+.graf h4,.tarj h4{font-size:13px;font-weight:600;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.graf h4 span{font-weight:400;color:var(--suave);font-size:11.5px}
+.graf svg{width:100%;height:auto}
+.graf .linea{stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2.2s var(--ease) .4s}
+.vis .graf .linea{stroke-dashoffset:0}
+.sueno{display:flex;gap:14px;align-items:center}
+.anillo{width:86px;height:86px;flex:none;position:relative}
+.anillo svg{width:100%;height:100%;transform:rotate(-90deg)}
+.anillo circle.p{stroke-dasharray:226;stroke-dashoffset:226;transition:stroke-dashoffset 1.8s var(--ease) .8s}
+.vis .anillo circle.p{stroke-dashoffset:113}
+.anillo b{position:absolute;inset:0;display:grid;place-items:center;font-size:18px;letter-spacing:-.04em}
+.crit{display:grid;gap:6px;font-size:12.5px}
+.crit div{display:flex;gap:8px;align-items:center}
+.crit i{width:14px;height:14px;border-radius:5px;background:var(--petroleo);display:grid;place-items:center;flex:none}
+.crit i.no{background:var(--piedra2)}
+.crit i svg{width:9px}
+.espera{background:var(--tinta);color:var(--piedra)}
+.espera p{font-size:13px;color:rgba(232,229,223,.7);margin:6px 0 12px}
+.espera .chip{font-size:11px;background:var(--arena);color:var(--tinta);border-radius:999px;padding:3px 9px}
+.espera .bts{display:flex;gap:8px}
+.espera .bts span{font-size:12px;border-radius:999px;padding:7px 12px;background:var(--piedra);color:var(--tinta);font-weight:500}
+.espera .bts span+span{background:transparent;color:var(--piedra);box-shadow:inset 0 0 0 1px rgba(232,229,223,.3)}
+.lista-mini{display:grid;gap:8px}
+.lista-mini div{display:flex;align-items:center;gap:10px;font-size:12.5px;background:var(--papel);border-radius:12px;padding:8px 10px}
+.lista-mini u{text-decoration:none;width:26px;height:26px;border-radius:8px;flex:none}
+.lista-mini span{margin-left:auto;font-size:11px;color:var(--suave)}
+.nota-demo{position:absolute;right:22px;bottom:-30px;font-size:12px;color:var(--suave)}
+/* flotantes sobre la ventana */
+.flot{position:absolute;z-index:3;background:var(--blanco);border-radius:18px;padding:12px 14px;box-shadow:0 20px 40px -18px rgba(21,29,43,.4);font-size:13px;display:flex;gap:10px;align-items:center;animation:flota 6s ease-in-out infinite}
+.flot.fa{left:-26px;top:38%}
+.flot.fb{right:-22px;top:12%;animation-delay:-3s}
+.flot u{text-decoration:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;flex:none}
+.flot b{display:block;font-weight:600}
+.flot span{color:var(--suave);font-size:12px}
+@keyframes flota{50%{transform:translateY(-8px)}}
+@media(max-width:1100px){.app{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}.app .lado{display:none}}
+@media(max-width:700px){.app{grid-template-columns:minmax(0,1fr);min-height:0}.app .col.der{display:none}.flot{display:none}.kpis b{font-size:19px}}
+/* cinta */
+.cinta{overflow:hidden;border-block:1px solid var(--linea);margin-top:72px;padding:18px 0;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.cinta .pista{display:flex;gap:44px;width:max-content;animation:cinta 40s linear infinite}
+.cinta span{font-size:clamp(1.3rem,1rem + 1vw,2rem);letter-spacing:-.04em;font-weight:500;color:var(--suave);display:inline-flex;align-items:center;gap:44px;white-space:nowrap}
+.cinta span:after{content:"";width:22px;height:10px;border-radius:9px;background:var(--purpura);opacity:.5}
+@keyframes cinta{to{transform:translateX(-50%)}}
+/* secciones */
+.sec{padding:clamp(80px,11vw,150px) 0;position:relative}
+.osc{background:var(--noche);color:var(--piedra)}
+.osc p{color:rgba(232,229,223,.66)}
+.cabeza{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:end;margin-bottom:56px}
+.cabeza p{font-size:1.1rem;color:var(--suave);max-width:46ch}
+@media(max-width:900px){.cabeza{grid-template-columns:minmax(0,1fr)}}
+/* en juego */
+.juego{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px)}
+.juego .pega{position:sticky;top:120px;align-self:start}
+.juego .pega p{margin-top:22px;font-size:1.1rem;color:var(--suave);max-width:36ch}
+.filas{display:grid}
+.fila{display:grid;grid-template-columns:76px minmax(0,1fr);gap:20px;padding:34px 0;border-top:1px solid var(--linea)}
+.fila .n{font-family:var(--s);font-style:italic;font-size:54px;line-height:.8;color:var(--purpura)}
+.fila h3{margin-bottom:8px}
+.fila p{color:var(--suave)}
+.fila .barra-p{height:8px;border-radius:9px;background:var(--piedra2);margin-top:16px;overflow:hidden}
+.fila .barra-p i{display:block;height:100%;width:0;background:var(--tinta);border-radius:9px;transition:width 1.6s var(--ease) .3s}
+.vis .barra-p i{width:var(--w)}
+.fila small{font-size:12px;color:var(--suave);display:block;margin-top:6px}
+@media(max-width:900px){.juego{grid-template-columns:minmax(0,1fr)}.juego .pega{position:static}}
+/* píldora */
+.pil{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:14px}
+.pil article{border-radius:28px;padding:30px;min-height:360px;display:flex;flex-direction:column;gap:14px;background:var(--grafito);position:relative;overflow:hidden}
+.pil .cap-pil{width:74px;height:32px;border-radius:20px;margin-bottom:auto}
+.pil h3{font-size:clamp(1.6rem,1.3rem + 1vw,2.3rem);color:var(--piedra)}
+.pil ul{list-style:none;padding:0;display:grid;gap:8px;font-size:15px;color:rgba(232,229,223,.66)}
+.pil ul li{display:flex;gap:10px}
+.pil ul li:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;margin-top:.62em;flex:none;opacity:.6}
+.pil .mo{background:var(--purpura);box-shadow:0 30px 60px -30px rgba(80,53,120,.9)}
+.pil .mo ul{color:rgba(243,241,236,.86)}
+.pil .mo .cap-pil{width:96px;height:42px;position:relative;overflow:hidden;background:linear-gradient(90deg,#6E7FA8 50%,#B0645A 50%);transition:background 1s}
+.pil .mo .cap-pil:after{content:"";position:absolute;inset:0;background:var(--lavanda);clip-path:inset(0 100% 0 0);transition:clip-path 1.4s var(--ease) .6s}
+.vis .pil .mo .cap-pil:after,.pil.vis .mo .cap-pil:after{clip-path:inset(0 0 0 0)}
+.pil .mo .cap-pil{margin-top:26px}
+.pil .mo .orejas{position:absolute;top:30px;left:54px;display:flex;gap:10px;opacity:0;transform:translateY(10px);transition:all .8s var(--ease) 1.6s}
+.pil.vis .mo .orejas{opacity:1;transform:none}
+.pil .mo .orejas i{width:13px;height:34px;border-radius:8px;background:var(--lavanda)}
+.pil .mo .orejas i:first-child{transform:rotate(-9deg)}.pil .mo .orejas i:last-child{transform:rotate(9deg)}
+@media(max-width:900px){.pil{grid-template-columns:minmax(0,1fr)}.pil article{min-height:0}}
+/* método */
+.metodo{position:relative}
+.camino{position:absolute;left:0;right:0;top:64px;height:120px;pointer-events:none}
+.camino path{stroke-dasharray:4 12}
+.camino .vivo{stroke-dasharray:1400;stroke-dashoffset:1400}
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;position:relative}
+.paso{background:var(--blanco);border-radius:28px;padding:26px;box-shadow:0 1px 0 rgba(21,29,43,.04),0 20px 40px -26px rgba(21,29,43,.3);display:flex;flex-direction:column;gap:14px}
+.paso .num{display:flex;justify-content:space-between;align-items:center}
+.paso .num b{width:44px;height:44px;border-radius:50%;background:var(--tinta);color:var(--piedra);display:grid;place-items:center;font-weight:600}
+.paso .num span{font-size:12px;color:var(--suave)}
+.paso h3{font-size:clamp(1.8rem,1.4rem + 1.2vw,2.6rem)}
+.paso p{color:var(--suave);font-size:15.5px}
+.mini{background:var(--papel);border-radius:18px;padding:14px;margin-top:auto;font-size:13px}
+.mini .frase{font-family:var(--s);font-style:italic;font-size:22px;line-height:1.1;letter-spacing:-.01em}
+.mini .meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.mini .meta div{background:var(--blanco);border-radius:10px;padding:8px}
+.mini .meta b{display:block;font-size:15px;letter-spacing:-.03em}
+.mini .meta span{font-size:10.5px;color:var(--suave)}
+.paleta{display:flex;gap:6px;margin-bottom:10px}
+.paleta i{flex:1;height:34px;border-radius:9px}
+.ofer{display:flex;justify-content:space-between;align-items:center;background:var(--blanco);border-radius:12px;padding:10px 12px;margin-top:6px}
+.ofer b{font-size:16px;letter-spacing:-.03em}
+.embudo{display:grid;gap:5px}
+.embudo div{height:24px;border-radius:7px;background:var(--petroleo);color:#E8E5DF;font-size:11px;display:flex;align-items:center;padding:0 10px;justify-content:space-between;transform-origin:left;transform:scaleX(0);transition:transform 1s var(--ease)}
+.vis .embudo div{transform:none}
+.embudo div:nth-child(2){transition-delay:.15s;opacity:.85}.embudo div:nth-child(3){transition-delay:.3s;opacity:.7}.embudo div:nth-child(4){transition-delay:.45s;background:var(--purpura)}
+@media(max-width:900px){.pasos{grid-template-columns:minmax(0,1fr)}.camino{display:none}}
+/* bento 5 S */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.b{border-radius:28px;padding:26px;background:var(--blanco);display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden;min-height:280px;box-shadow:0 1px 0 rgba(21,29,43,.04),0 16px 34px -24px rgba(21,29,43,.28)}
+.b .s{font-family:var(--s);font-style:italic;font-size:64px;line-height:.8;letter-spacing:-.03em;color:var(--purpura);opacity:.9}
+.b h3{margin-top:auto}
+.b p{color:var(--suave);font-size:15px}
+.b .pre{font-size:13px;font-weight:600;background:var(--papel);border-radius:999px;padding:5px 11px;align-self:flex-start}
+.b1{grid-column:span 2}.b2{grid-column:span 2}.b3{grid-column:span 2;background:var(--tinta);color:var(--piedra)}
+.b4{grid-column:span 3;background:var(--petroleo);color:var(--piedra)}.b5{grid-column:span 3;background:var(--purpura);color:var(--piedra)}
+.b3 p,.b4 p,.b5 p{color:rgba(232,229,223,.72)}
+.b3 .s,.b4 .s,.b5 .s{color:var(--lavanda)}
+.b3 .pre,.b4 .pre,.b5 .pre{background:rgba(232,229,223,.12);color:var(--piedra)}
+.burbujas{position:absolute;right:20px;top:22px;display:grid;gap:6px;justify-items:end}
+.burbujas span{font-size:12px;background:var(--papel);border-radius:14px 14px 4px 14px;padding:7px 11px;max-width:170px}
+.burbujas span:nth-child(2){background:var(--lavanda);border-radius:14px 14px 14px 4px;justify-self:start}
+.envivo{position:absolute;right:20px;top:22px;background:var(--papel);border-radius:16px;padding:10px 12px;font-size:12px;width:170px}
+.envivo b{display:flex;gap:6px;align-items:center;font-size:11px;color:#B0453A}
+.envivo b i{width:7px;height:7px;border-radius:50%;background:#D0503F;animation:late 1.2s infinite}
+.mini-dash{position:absolute;right:18px;top:20px;width:180px;display:grid;gap:6px}
+.mini-dash div{height:10px;border-radius:9px;background:rgba(232,229,223,.12);overflow:hidden}
+.mini-dash div i{display:block;height:100%;background:var(--lavanda);border-radius:9px;width:0;transition:width 1.4s var(--ease)}
+.vis .mini-dash div i{width:var(--w)}
+.equipo{position:absolute;right:22px;top:22px;display:flex}
+.equipo span{width:40px;height:40px;border-radius:50%;border:2px solid var(--petroleo);margin-left:-10px;display:grid;place-items:center;font-size:12px;font-weight:600;color:var(--tinta)}
+.ruta{position:absolute;right:22px;top:26px;display:flex;gap:4px;align-items:center}
+.ruta i{width:26px;height:6px;border-radius:9px;background:rgba(232,229,223,.25)}
+.ruta i.on{background:var(--lavanda)}
+@media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.b1,.b2,.b3,.b4,.b5{grid-column:span 1}.b5{grid-column:span 2}}
+@media(max-width:640px){.bento{grid-template-columns:minmax(0,1fr)}.b5{grid-column:span 1}.b{min-height:250px}}
+/* precios */
+.precios{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.pr{border-radius:28px;padding:26px;background:var(--grafito);display:flex;flex-direction:column;gap:12px}
+.pr .q{font-size:13px;color:rgba(232,229,223,.6)}
+.pr h3{color:var(--piedra)}
+.pr .monto{font-size:clamp(2.2rem,1.8rem + 1.2vw,3rem);font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--piedra);font-variant-numeric:tabular-nums}
+.pr .monto small{display:block;font-size:13px;font-weight:400;letter-spacing:0;color:rgba(232,229,223,.6);margin-top:8px}
+.pr ul{list-style:none;padding:0;display:grid;gap:8px;font-size:14.5px;color:rgba(232,229,223,.72);margin-bottom:8px}
+.pr ul li{display:flex;gap:10px}
+.pr ul li svg{flex:none;margin-top:4px}
+.pr .btn{margin-top:auto;width:100%}
+.pr.top{background:var(--piedra);color:var(--tinta);outline:1px solid var(--lavanda)}
+.pr.top h3,.pr.top .monto{color:var(--tinta)}
+.pr.top .q,.pr.top .monto small,.pr.top ul{color:var(--suave)}
+.pr .tag{align-self:flex-start;font-size:12px;font-weight:600;background:var(--lavanda);color:var(--tinta);border-radius:999px;padding:4px 10px}
+@media(max-width:1100px){.precios{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.precios{grid-template-columns:minmax(0,1fr)}}
+.letra{font-size:13px;color:rgba(232,229,223,.5);margin-top:22px}
+/* cohort */
+.linea-t{display:grid;grid-template-columns:repeat(8,minmax(150px,1fr));gap:0;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
+.hito{scroll-snap-align:start;padding:0 16px 0 0;position:relative}
+.hito .pt{height:2px;background:var(--linea);position:relative;margin:24px 0 22px}
+.hito .pt:before{content:"";position:absolute;left:0;top:-6px;width:14px;height:14px;border-radius:50%;background:var(--piedra);box-shadow:inset 0 0 0 2px var(--tinta)}
+.hito.hoy .pt:before{background:var(--purpura);box-shadow:0 0 0 6px rgba(80,53,120,.18)}
+.hito.hoy .pt{background:linear-gradient(90deg,var(--purpura),var(--linea))}
+.hito time{font-size:13px;color:var(--suave);font-weight:500}
+.hito h4{font-size:19px;letter-spacing:-.03em;font-weight:600;margin-bottom:6px;line-height:1.1}
+.hito p{font-size:14px;color:var(--suave)}
+.hito.grande h4{font-family:var(--s);font-style:italic;font-weight:400;font-size:26px}
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
+details{border-top:1px solid var(--linea)}
+details:last-child{border-bottom:1px solid var(--linea)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-size:clamp(1.05rem,1rem + .3vw,1.25rem);font-weight:500;letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}
+summary span{width:34px;height:34px;border-radius:50%;background:var(--papel);display:grid;place-items:center;flex:none;transition:transform .3s var(--ease),background .3s}
+details[open] summary span{transform:rotate(45deg);background:var(--lavanda)}
+details p{padding:0 0 22px;color:var(--suave);max-width:60ch}
+@media(max-width:900px){.faq{grid-template-columns:minmax(0,1fr)}}
+/* cierre */
+.cierre{background:var(--purpura);color:#F3F1EC;border-radius:40px;padding:clamp(40px,7vw,96px);position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:end}
+.cierre h2{font-size:clamp(2.6rem,1.6rem + 4vw,5.6rem)}
+.cierre p{color:rgba(243,241,236,.78);margin-top:20px;max-width:40ch;font-size:1.1rem}
+.cierre .conejo-g{position:absolute;right:-40px;bottom:-90px;width:clamp(240px,32vw,440px);height:clamp(240px,32vw,440px);opacity:.1;transform:rotate(-8deg)}
+.cierre .reloj div{background:rgba(243,241,236,.1);box-shadow:none}
+.cierre .reloj b{color:#F3F1EC}.cierre .reloj span{color:rgba(243,241,236,.6)}
+@media(max-width:900px){.cierre{grid-template-columns:minmax(0,1fr);border-radius:28px}}
+footer{padding:70px 0 40px;font-size:14px;color:var(--suave)}
+footer .w{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:30px}
+footer h5{font-size:14px;color:var(--tinta);margin-bottom:12px;font-weight:600}
+footer ul{list-style:none;padding:0;display:grid;gap:8px}
+footer a:hover{color:var(--purpura)}
+footer .logo{color:var(--tinta)}
+footer .legal{grid-column:1/-1;border-top:1px solid var(--linea);padding-top:22px;font-size:12.5px}
+@media(max-width:800px){footer .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+/* botón fijo celular */
+.fijo{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;transform:translateY(140%);transition:transform .4s var(--ease)}
+.fijo .btn{width:100%;box-shadow:0 16px 40px -12px rgba(21,29,43,.5)}
+.fijo.ver{transform:none}
+@media(max-width:760px){.fijo{display:block}}
+/* movimiento de la casa */
+[data-revelar]{opacity:0;transform:translateY(14px);transition:opacity .52s var(--ease),transform .52s var(--ease)}
+[data-revelar].vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  [data-revelar]{opacity:1;transform:none}
+  .graf .linea{stroke-dashoffset:0}.anillo circle.p{stroke-dashoffset:113}.barra-p i{width:var(--w)!important}.embudo div{transform:none}.mini-dash div i{width:var(--w)}.camino .vivo{stroke-dashoffset:0}
+  .pil .mo .cap-pil:after{clip-path:none}.pil .mo .orejas{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cc" viewBox="0 0 100 100"><rect x="31" y="10" width="14" height="54" rx="7" transform="rotate(-9 38 60)"/><rect x="55" y="10" width="14" height="54" rx="7" transform="rotate(9 62 60)"/><rect x="12" y="54" width="76" height="34" rx="17"/></symbol>
+  <symbol id="fl" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ok" viewBox="0 0 12 12"><path d="M2.5 6.2 5 8.5l4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav"><div class="w"><div class="bar">
+  <a class="logo" href="#"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></a>
+  <ul><li><a href="#metodo">Método</a></li><li><a href="#s">Las 5 S</a></li><li><a href="#precios">Precios</a></li><li><a href="#cohort">Cohort 01</a></li></ul>
+  <a class="btn chico" href="grand-opening.html">Clase gratis, 15 dic</a>
+</div></div></header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="w">
+    <div class="hero-top">
+      <div data-revelar>
+        <span class="pase"><b><i></i>Grand Opening</b><span class="lg">Martes 15 de diciembre · 6 pm CDMX</span><span class="ct">Mar 15 dic · 6 pm CDMX</span></span>
+        <h1>Convierte tu sueño en un <em class="s">plan</em> de negocio.</h1>
+      </div>
+      <div class="hero-der" data-revelar style="transition-delay:.12s">
+        <p>Una clase gratis, en vivo, donde sales sabiendo qué vendes, a quién y qué haces el miércoles en la mañana.<br>La IA hace el trabajo pesado y la creatividad sigue siendo tuya.</p>
+        <div class="acc"><a class="btn" href="grand-opening.html">Aparta tu lugar gratis <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a></div>
+        <div class="reloj" data-reloj></div>
+      </div>
+    </div>
+
+    <div class="ventana" data-revelar style="transition-delay:.2s" aria-label="Vista del sistema sueñOS.io con datos de ejemplo" role="img">
+      <div class="flot fa"><u style="background:#E6DEF2"><svg width="18" height="18" fill="#503578"><use href="#cc"/></svg></u><div><b>Tu marca está lista</b><span>BranDNA · hace 2 min</span></div></div>
+      <div class="flot fb"><u style="background:#D7E6E2"><svg width="16" height="16" style="color:#174B49"><use href="#ok"/></svg></u><div><b>Quest cerrada</b><span>Tu oferta con precio</span></div></div>
+      <div class="barra"><i></i><i></i><i></i><span>sueñOS.io · Dreamboard</span></div>
+      <div class="app">
+        <div class="lado">
+          <div class="mi"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>sueñOS</div>
+          <a class="on">Hoy</a><a>Mi sueño</a><a>Quests <em>3</em></a><a>Mi marca</a><a>Clases</a><a>Comunidad</a>
+          <div class="s5"><div><i style="background:#C9B8E3"></i>Social</div><div><i style="background:#D8C7A6"></i>School</div><div><i style="background:#E8E5DF"></i>Software</div><div><i style="background:#3E8E6C"></i>Studio</div><div><i style="background:#503578;box-shadow:inset 0 0 0 1px #C9B8E3"></i>Startup</div></div>
+        </div>
+        <div class="col">
+          <div class="saludo">Buenos días, Ana<small>Clínica de estética · semana 3 de 14</small></div>
+          <div class="kpis"><div><b data-contar="17">0</b><span>pacientes nuevos</span></div><div><b data-contar="5">0</b><span>ventas esta semana</span></div><div><b data-contar="3">0</b><span>quests cerradas</span></div></div>
+          <div class="tarj graf"><h4>Pacientes por semana <span>real vs. ritmo de tu sueño</span></h4>
+            <svg viewBox="0 0 320 120" aria-hidden="true">
+              <g stroke="rgba(21,29,43,.08)"><path d="M0 20H320M0 60H320M0 100H320"/></g>
+              <path d="M10 100 L60 92 L110 88 L160 74 L210 62 L260 48 L310 30" fill="none" stroke="#D8C7A6" stroke-width="2" stroke-dasharray="5 6"/>
+              <path class="linea" d="M10 104 L60 96 L110 97 L160 78 L210 84 L260 52 L310 22" fill="none" stroke="#174B49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="310" cy="22" r="5" fill="#174B49"/>
+            </svg></div>
+          <div class="lista-mini"><div><u style="background:#E6DEF2"></u>Reel: rutina de noche en 3 pasos<span>Mié 7:30 pm</span></div><div><u style="background:#D7E6E2"></u>Carrusel: el mito del ácido<span>Vie 9:00 am</span></div></div>
+        </div>
+        <div class="col der">
+          <div class="tarj"><h4>Tu sueño</h4><div class="sueno"><div class="anillo"><svg viewBox="0 0 86 86"><circle cx="43" cy="43" r="36" fill="none" stroke="#E8E5DF" stroke-width="8"/><circle class="p" cx="43" cy="43" r="36" fill="none" stroke="#503578" stroke-width="8" stroke-linecap="round"/></svg><b>2 de 4</b></div>
+            <div class="crit"><div><i><svg style="color:#fff"><use href="#ok"/></svg></i>Oferta con precio</div><div><i><svg style="color:#fff"><use href="#ok"/></svg></i>Primeras 5 ventas</div><div><i class="no"></i>40 pacientes al mes</div><div><i class="no"></i>Socio para el local</div></div></div></div>
+          <div class="tarj espera"><span class="chip">Espera tu sí</span><h4 style="margin-top:10px">Campaña de $3,000 MXN al día</h4><p>Se detiene sola si el costo por paciente pasa de $450 MXN.</p><div class="bts"><span>Aprobar</span><span>Revisar</span></div></div>
+        </div>
+      </div>
+      <span class="nota-demo">Datos de ejemplo</span>
+    </div>
+  </div>
+  <div class="cinta" aria-hidden="true"><div class="pista">
+    <span>BranDNA</span><span>Offer Designer</span><span>GTM</span><span>Funnels</span><span>Contenido</span><span>Comunidad</span><span>Clases en vivo</span><span>Mastermind</span>
+    <span>BranDNA</span><span>Offer Designer</span><span>GTM</span><span>Funnels</span><span>Contenido</span><span>Comunidad</span><span>Clases en vivo</span><span>Mastermind</span>
+  </div></div>
+</section>
+
+<section class="sec" id="juego">
+  <div class="w juego">
+    <div class="pega" data-revelar>
+      <span class="eti"><i></i>Lo que está en juego</span>
+      <h2 style="margin-top:18px">Un sueño sin plan se queda en <em class="s">pausa.</em></h2>
+      <p>No te falta talento.<br>Te falta un orden: qué va primero, qué después y qué ya no tienes que hacer tú.</p>
+    </div>
+    <div class="filas">
+      <div class="fila" data-revelar><span class="n">01</span><div><h3>La idea vive en las notas del celular.</h3><p>Esperando el momento perfecto, que nunca llega solo.</p><div class="barra-p"><i style="--w:12%"></i></div><small>Avance de tu sueño</small></div></div>
+      <div class="fila" data-revelar><span class="n">02</span><div><h3>Pagas herramientas que nadie usa.</h3><p>Suscripciones sueltas, sin un sistema que las junte.</p><div class="barra-p"><i style="--w:28%"></i></div><small>Lo que de verdad usas</small></div></div>
+      <div class="fila" data-revelar><span class="n">03</span><div><h3>Publicas, pero no sabes qué vendes.</h3><p>Contenido sin rumbo que no se convierte en clientes.</p><div class="barra-p"><i style="--w:8%"></i></div><small>Contenido que vende</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec osc" id="pildora">
+  <div class="w">
+    <div class="cabeza">
+      <div data-revelar><span class="eti"><i></i>La píldora morada</span><h2 style="margin-top:18px">Ni azul ni roja.<br>Tómate la <em class="s">morada.</em></h2></div>
+      <p data-revelar style="color:rgba(232,229,223,.66)">No tienes que escoger entre soñar o ejecutar.<br>La morada es despertar sin dejar de soñar: no escapas del juego, aprendes a jugarlo a tu manera.</p>
+    </div>
+    <div class="pil" data-revelar>
+      <article><span class="cap-pil" style="background:#6E7FA8"></span><h3>Soñar</h3><ul><li>Visión, propósito y pasión</li><li>Tu creatividad</li><li>Crear lo que nadie está haciendo</li></ul></article>
+      <article><span class="cap-pil" style="background:#B0645A"></span><h3>Ejecutar</h3><ul><li>Números, ventas y sistemas</li><li>La IA que hace el trabajo</li><li>Competir donde ya hay demanda</li></ul></article>
+      <article class="mo"><span class="orejas"><i></i><i></i></span><span class="cap-pil"></span><h3>sueñOS</h3><ul><li>Demanda probada con una posición propia</li><li>Del sueño al plan, con la IA ejecutando</li><li>La creatividad, siempre tuya</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec metodo" id="metodo">
+  <div class="w">
+    <div class="cabeza">
+      <div data-revelar><span class="eti"><i></i>Ingeniería a la inversa</span><h2 style="margin-top:18px">Empezamos por el final: tu <em class="s">sueño.</em></h2></div>
+      <p data-revelar>Casi todos empiezan por las herramientas y se pierden.<br>Aquí caminamos hacia atrás, desde lo que quieres lograr hasta lo que haces hoy.</p>
+    </div>
+    <div style="position:relative">
+      <svg class="camino" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M60 60 C 260 -10, 360 130, 600 60 S 940 -10, 1140 60" fill="none" stroke="rgba(21,29,43,.18)" stroke-width="2"/>
+        <path class="vivo" d="M60 60 C 260 -10, 360 130, 600 60 S 940 -10, 1140 60" fill="none" stroke="#503578" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <div class="pasos">
+        <article class="paso" data-revelar><div class="num"><b>1</b><span>Día 1</span></div><h3>Sueña</h3><p>Escribes tu sueño y tu condición de victoria en números: cuánto, para cuándo y para qué.</p>
+          <div class="mini"><div class="frase">“Una clínica con agenda llena y tiempo para mi hija.”</div><div class="meta"><div><b>40</b><span>pacientes al mes</span></div><div><b>Jun</b><span>2027</span></div><div><b>3</b><span>días libres</span></div></div></div></article>
+        <article class="paso" data-revelar style="transition-delay:.1s"><div class="num"><b>2</b><span>Semana 1</span></div><h3>Diseña</h3><p>Tu marca con BranDNA, tu oferta con Offer Designer y tu ruta al mercado con GTM.</p>
+          <div class="mini"><div class="paleta"><i style="background:#503578"></i><i style="background:#174B49"></i><i style="background:#D8C7A6"></i><i style="background:#E8E5DF;box-shadow:inset 0 0 0 1px rgba(21,29,43,.1)"></i></div><div class="ofer"><span>Paquete 3 sesiones</span><b>$2,400 MXN</b></div></div></article>
+        <article class="paso" data-revelar style="transition-delay:.2s"><div class="num"><b>3</b><span>Semana 2 en adelante</span></div><h3>Construye</h3><p>sueñOS.io pone tu plan a trabajar: contenido, funnels, ventas y comunidad.</p>
+          <div class="mini embudo"><div>Alcance<span>12,400</span></div><div style="width:78%">Conversaciones<span>310</span></div><div style="width:56%">Citas<span>42</span></div><div style="width:34%">Clientes<span>17</span></div></div></article>
+      </div>
+      <p style="font-size:12px;color:var(--suave);margin-top:14px">Ejemplos ilustrativos, no resultados prometidos.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s" style="padding-top:0">
+  <div class="w">
+    <div class="cabeza">
+      <div data-revelar><span class="eti"><i></i>Gratis + 3 niveles</span><h2 style="margin-top:18px">Avanza a tu <em class="s">ritmo.</em></h2></div>
+      <p data-revelar>Empiezas gratis y subes cuando tu negocio lo pida.<br>Todo se paga cada 33 días y cancelas cuando quieras.</p>
+    </div>
+    <div class="bento">
+      <article class="b b1" data-revelar><span class="s">0</span><div class="burbujas" aria-hidden="true"><span>¿Alguien ya probó el GTM?</span><span>¡Yo! Mañana lo comparto</span></div><h3>Gratis</h3><p>La comunidad y la clase en vivo cada martes.</p><span class="pre">US$0</span></article>
+      <article class="b b2" data-revelar style="transition-delay:.06s"><span class="s">11</span><div class="envivo" aria-hidden="true"><b style="color:var(--purpura)">TUS TOOLS</b>BranDNA · Offer Designer · GTM</div><h3>Tools</h3><p>Tu marca, tu oferta y tu ruta al mercado, con IA.</p><span class="pre">US$11 cada 33 días</span></article>
+      <article class="b b3" data-revelar style="transition-delay:.12s"><span class="s">111</span><div class="mini-dash" aria-hidden="true"><div><i style="--w:82%"></i></div><div><i style="--w:56%"></i></div><div><i style="--w:68%"></i></div></div><h3>Software</h3><p>Tu negocio operando en sueñOS mientras aprendes a manejarlo.</p><span class="pre">US$111 cada 33 días</span></article>
+      <article class="b b4" data-revelar><span class="s">1,111</span><div class="equipo" aria-hidden="true"><span style="background:#C9B8E3">CM</span><span style="background:#D8C7A6">MB</span><span style="background:#E8E5DF">ED</span></div><h3>Studio · lo hacemos por ti</h3><p>Nuestro equipo y la IA operan tu marketing en sueñOS: contenido, anuncios y seguimiento.<br>Tú apruebas.</p><span class="pre">US$1,111 cada 33 días · por aplicación</span></article>
+      <article class="b b5" data-revelar style="transition-delay:.06s"><span class="s">1,111</span><div class="ruta" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div><h3>Startup · lo construimos contigo</h3><p>Dreamcubator Cohort 01: 99 días, 33 lugares, kickoff el 11 de enero.<br>Tus apps, superpowers y automatizaciones, con mastermind.</p><span class="pre">US$1,111 cada 33 días · por aplicación</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec osc" id="precios">
+  <div class="w">
+    <div class="cabeza">
+      <div data-revelar><span class="eti"><i></i>Precios en dólares, cada 33 días</span><h2 style="margin-top:18px">Pagas por lo que <em class="s">usas.</em></h2></div>
+      <p data-revelar style="color:rgba(232,229,223,.66)">Pagar no compra resultados.<br>Desbloquea herramientas y acompañamiento, y el juego lo juegas tú.</p>
+    </div>
+    <div class="precios">
+      <article class="pr" data-revelar><span class="q">Comunidad y clases</span><h3>Gratis</h3><div class="monto">US$0<small>para siempre</small></div><ul><li><svg width="12" height="12"><use href="#ok"/></svg>Clase en vivo cada martes</li><li><svg width="12" height="12"><use href="#ok"/></svg>Comunidad</li><li><svg width="12" height="12"><use href="#ok"/></svg>El método completo</li></ul><a class="btn lav" href="grand-opening.html">Aparta tu lugar gratis</a></article>
+      <article class="pr" data-revelar style="transition-delay:.06s"><span class="q">Tools</span><h3>Tus herramientas</h3><div class="monto">US$11<small>cada 33 días</small></div><ul><li><svg width="12" height="12"><use href="#ok"/></svg>BranDNA: tu marca</li><li><svg width="12" height="12"><use href="#ok"/></svg>Offer Designer: tu oferta</li><li><svg width="12" height="12"><use href="#ok"/></svg>GTM: tu ruta al mercado</li></ul><a class="btn claro" href="paquete.html">Ver Tools</a></article>
+      <article class="pr top" data-revelar style="transition-delay:.12s"><span class="tag">Para operar tu negocio</span><span class="q">Software</span><h3>sueñOS.io</h3><div class="monto">US$111<small>cada 33 días, cancelas cuando quieras</small></div><ul><li><svg width="12" height="12"><use href="#ok"/></svg>sueñOS operando contigo, nada a mano</li><li><svg width="12" height="12"><use href="#ok"/></svg>Clase de implementación los jueves</li><li><svg width="12" height="12"><use href="#ok"/></svg>Comunidad sueñOS.io</li></ul><a class="btn" href="suenos.html">Conoce sueñOS.io</a></article>
+      <article class="pr" data-revelar style="transition-delay:.18s"><span class="q">Studio o Startup</span><h3>Dos caminos</h3><div class="monto">US$1,111<small>cada 33 días, por aplicación</small></div><ul><li><svg width="12" height="12"><use href="#ok"/></svg><span><b>Studio:</b> lo hacemos por ti</span></li><li><svg width="12" height="12"><use href="#ok"/></svg><span><b>Startup:</b> Dreamcubator Cohort 01, lo construimos contigo</span></li><li><svg width="12" height="12"><use href="#ok"/></svg>33 lugares, cierre el 8 de enero</li></ul><a class="btn claro" href="aplicar.html">Aplica</a></article>
+    </div>
+    <p class="letra">Dreamcubator no es un posgrado ni un programa con validez oficial.<br>No prometemos ingresos.<br>Para mayores de 18 años.</p>
+  </div>
+</section>
+
+<section class="sec" id="cohort">
+  <div class="w">
+    <div class="cabeza">
+      <div data-revelar><span class="eti"><i></i>Cohort 01 · 100% en línea</span><h2 style="margin-top:18px">El camino de la primera <em class="s">cohort.</em></h2></div>
+      <p data-revelar>Todos los martes de diciembre hay clase gratis en vivo.<br>El 8 de enero se cierra la inscripción y el 11 arrancamos los 99 días.</p>
+    </div>
+    <div class="linea-t" data-revelar>
+      <div class="hito hoy grande"><time>Mar 15 dic</time><div class="pt"></div><h4>Grand Opening</h4><p>Clase gratis y apertura</p></div>
+      <div class="hito"><time>Mar 22 dic</time><div class="pt"></div><h4>Masterclass demo</h4><p>El sistema de punta a punta</p></div>
+      <div class="hito"><time>Mar 29 dic</time><div class="pt"></div><h4>Visión 2027</h4><p>Del sueño al plan de tu año</p></div>
+      <div class="hito"><time>Mar 5 ene</time><div class="pt"></div><h4>Última masterclass</h4><p>Lo que necesitas antes de decidir</p></div>
+      <div class="hito"><time>Vie 8 ene</time><div class="pt"></div><h4>Cierre</h4><p>Última llamada para la Cohort 01</p></div>
+      <div class="hito grande"><time>Lun 11 ene</time><div class="pt"></div><h4>Kickoff</h4><p>Empiezan los 99 días</p></div>
+      <div class="hito"><time>Lun 29 mar</time><div class="pt"></div><h4>Grand Launch</h4><p>Todos lanzan juntos</p></div>
+      <div class="hito grande"><time>Lun 19 abr</time><div class="pt"></div><h4>Demo Day</h4><p>Tu negocio funcionando</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="preguntas" style="padding-top:0">
+  <div class="w faq">
+    <div data-revelar><span class="eti"><i></i>Preguntas</span><h2 style="margin-top:18px">Antes de <em class="s">apartar</em> tu lugar.</h2></div>
+    <div data-revelar>
+      <details><summary>¿La clase de verdad es gratis?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Sí.<br>La clase vale por sí sola y no tienes que comprar nada para tomarla.</p></details>
+      <details><summary>¿Necesito saber de tecnología o de IA?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No.<br>Necesitas una computadora con internet y tu idea.<br>Lo demás lo hacemos juntos, paso a paso.</p></details>
+      <details><summary>¿Y si apenas tengo la idea?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Justo para eso es.<br>Empezamos por tu sueño y caminamos hacia atrás hasta saber qué hacer hoy.</p></details>
+      <details><summary>¿Me garantizan ingresos?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No.<br>Pagar desbloquea herramientas y acompañamiento.<br>El trabajo y los resultados son tuyos, y nosotros te guiamos.</p></details>
+      <details><summary>¿Cuál nivel es para mí?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Empieza gratis en la clase.<br>Si quieres el sistema para tu negocio, sigue Software.<br>Studio y Startup son por aplicación, después de una llamada de 21 minutos.</p></details>
+      <details><summary>¿Es presencial?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No.<br>Todo es 100% en línea, desde donde estés.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding:0 0 40px">
+  <div class="w">
+    <div class="cierre" data-revelar>
+      <svg class="conejo-g" fill="#F3F1EC" aria-hidden="true"><use href="#cc"/></svg>
+      <div><span class="eti" style="color:rgba(243,241,236,.7)"><i style="background:#C9B8E3"></i>Mi sueño es hacer el tuyo realidad</span><h2 style="margin-top:18px">Tu sueño ya esperó <em class="s">suficiente.</em></h2><p>Este martes, a las 6 pm CDMX, empieza el plan.<br>Gratis y en vivo.</p></div>
+      <div><div class="reloj" data-reloj style="margin:0 0 18px"></div><a class="btn lav" href="grand-opening.html">Aparta tu lugar gratis <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="w">
+  <div><a class="logo" href="#" style="padding:0;margin-bottom:12px"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></a><p>Sigue al conejo blanco y tómate la morada.</p></div>
+  <div><h5>Dreamcubator</h5><ul><li><a href="grand-opening.html">Grand Opening</a></li><li><a href="#cohort">Cohort 01</a></li><li><a href="aplicar.html">Aplica</a></li></ul></div>
+  <div><h5>sueñOS.io</h5><ul><li><a href="suenos.html">El sistema operativo</a></li><li><a href="herramientas.html">Herramientas</a></li></ul></div>
+  <div><h5>Happpy</h5><ul><li><a href="https://comunidad.happpy.mba">Comunidad</a></li><li><a href="grand-opening.html">Clases gratis</a></li></ul></div>
+  <p class="legal">Dreamcubator y sueñOS.io son de Happpy.<br>No prometemos ingresos ni resultados: pagar desbloquea herramientas y acompañamiento, y el trabajo y los resultados son tuyos.<br>Precios en dólares (USD), cada 33 días.<br>Dreamcubator no es un posgrado ni un programa con validez oficial.<br>Para mayores de 18 años.</p>
+</div></footer>
+
+<div class="fijo" id="fijo"><a class="btn" href="grand-opening.html">Aparta tu lugar gratis <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a></div>
+
+<script>
+(()=>{
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* aparecer */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target);}}),{threshold:.18});
+document.querySelectorAll("[data-revelar],.ventana,.pil,.paso,.b3,.mini").forEach(el=>io.observe(el));
+/* contar */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,fin=+el.dataset.contar;cio.unobserve(el);if(reduce){el.textContent=fin;return;}const t0=performance.now();const paso=t=>{const p=Math.min(1,(t-t0)/1200);el.textContent=Math.round(fin*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(paso);};requestAnimationFrame(paso);}),{threshold:.5});
+document.querySelectorAll("[data-contar]").forEach(el=>cio.observe(el));
+/* reloj al Grand Opening: mar 15 dic 2026, 6 pm CDMX */
+const meta=Date.parse("2026-12-16T00:00:00Z");
+const relojes=document.querySelectorAll("[data-reloj]");
+const pinta=()=>{let s=Math.max(0,Math.floor((meta-Date.now())/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
+  const html=s+d+h+m===0?'<div><b>En vivo</b><span>ya empezamos</span></div>':[[d,"días"],[h,"horas"],[m,"min"],[s,"seg"]].map(([n,t])=>`<div><b>${String(n).padStart(2,"0")}</b><span>${t}</span></div>`).join("");
+  relojes.forEach(r=>r.innerHTML=html);};
+pinta();setInterval(pinta,1000);
+/* el camino se dibuja con el scroll */
+const vivo=document.querySelector(".camino .vivo"),met=document.getElementById("metodo");
+if(vivo&&!reduce){const L=vivo.getTotalLength();vivo.style.strokeDasharray=L;vivo.style.strokeDashoffset=L;
+  const upd=()=>{const r=met.getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height*.7)));vivo.style.strokeDashoffset=L*(1-p);};
+  addEventListener("scroll",upd,{passive:true});upd();}
+/* botón fijo en celular */
+const fijo=document.getElementById("fijo"),hero=document.getElementById("inicio"),cierre=document.querySelector(".cierre");
+let heroVisible=true,cierreVisible=false;
+const fio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.target===hero)heroVisible=e.isIntersecting;else cierreVisible=e.isIntersecting;});fijo.classList.toggle("ver",!heroVisible&&!cierreVisible);});
+fio.observe(hero);fio.observe(cierre);
+/* medir: escena:cambio */
+const vistas=new Set();
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id||"cierre";window.dispatchEvent(new CustomEvent("escena:cambio",{detail:{pagina:"inicio",escena:id}}));if(vistas.has(id))return;vistas.add(id);(window.dataLayer=window.dataLayer||[]).push({event:"escena_cambio",pagina:"inicio",escena:id});if(typeof fbq==="function")fbq("trackCustom","EscenaVista",{pagina:"inicio",escena:id});}),{threshold:.4});
+document.querySelectorAll("main>section").forEach(s=>sio.observe(s));
+})();
+</script>
+</body>
+</html>
