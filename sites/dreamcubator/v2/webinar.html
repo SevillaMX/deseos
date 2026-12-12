@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Webinar gratis · Dreamcubator by Happpy</title>
+<meta name="description" content="Webinar gratis de Dreamcubator by Happpy: en vivo cada martes a las 6 pm CDMX, o míralo ahora.">
+<meta name="claude:search" content="Página del webinar gratis de Dreamcubator by Happpy, con dos opciones: en vivo cada martes a las 6 pm hora de Ciudad de México, con cuenta regresiva al siguiente martes, o verlo ahora en su versión grabada disponible siempre. Al final ofrece dos caminos según las ventas: consultoría gratuita de 21 minutos (Sueño Score) para quien vende 1,000 dólares o más al mes, o el pack de Tools de 111 dólares para los demás.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+[hidden]{display:none!important}
+.hero-l{padding:120px 0 30px}
+.hero-l .w{display:grid;gap:34px}
+.hero-l .titulo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:end}
+.hero-l h1{font-size:clamp(2.7rem,1.5rem + 4.6vw,5.6rem)}
+.hero-l h1 em{color:var(--purpura)}
+.hero-l .titulo p{color:var(--suave);font-size:1.12rem;max-width:36ch}
+@media(max-width:900px){.hero-l .titulo{grid-template-columns:minmax(0,1fr)}}
+/* video */
+.vsl{position:relative;aspect-ratio:16/9;border-radius:30px;overflow:hidden;background:var(--grafito);box-shadow:0 40px 80px -40px rgba(21,29,43,.55)}
+.vsl iframe,.vsl video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.portada{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(70% 90% at 75% 20%,#2B2F3A,transparent 70%),var(--grafito);color:var(--piedra)}
+.portada .marco{position:absolute;inset:22px;border-radius:20px;box-shadow:inset 0 0 0 1px rgba(232,229,223,.08)}
+.portada .cap-g{position:absolute;left:6%;bottom:10%;width:min(30%,260px);opacity:.9}
+.portada .txt{position:absolute;left:6%;top:9%;max-width:58%}
+.portada .txt b{display:block;font-size:clamp(1.2rem,.9rem + 1.6vw,2.4rem);letter-spacing:-.04em;font-weight:600;line-height:1.05}
+.portada .txt span{font-size:13px;color:rgba(232,229,223,.6)}
+.play{width:clamp(64px,8vw,96px);height:clamp(64px,8vw,96px);border-radius:50%;background:var(--lavanda);display:grid;place-items:center;box-shadow:0 0 0 12px rgba(201,184,227,.12),0 0 0 26px rgba(201,184,227,.06);position:relative;z-index:2}
+.play svg{width:30%;margin-left:6%}
+.dur{position:absolute;right:28px;bottom:26px;font-size:13px;background:rgba(232,229,223,.1);border-radius:999px;padding:6px 12px;color:rgba(232,229,223,.8)}
+.bajo-video{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips span{font-size:13px;font-weight:500;background:var(--papel);border-radius:999px;padding:8px 13px;box-shadow:inset 0 0 0 1px var(--linea)}
+.opciones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.op{border-radius:26px;padding:clamp(22px,2.6vw,30px);display:grid;gap:12px;align-content:start;cursor:pointer;text-align:left;font:inherit;border:0;transition:transform .25s var(--ease),box-shadow .25s}
+.op:active{transform:scale(.98)}
+.op.vivo{background:var(--blanco);color:var(--tinta);box-shadow:0 1px 0 rgba(21,29,43,.04),0 16px 34px -24px rgba(21,29,43,.3)}
+.op.ahora{background:var(--purpura);color:#F3F1EC;box-shadow:0 16px 34px -20px rgba(80,53,120,.7)}
+.op .k{font-size:13px;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.op.vivo .k i{width:8px;height:8px;border-radius:50%;background:#B5523F;display:inline-block}
+.op h3{font-size:clamp(1.4rem,1.2rem + .8vw,1.9rem)}
+.op p{font-size:15px;opacity:.75}
+.op .cuenta{font-variant-numeric:tabular-nums;font-weight:600;font-size:1.1rem}
+@media(max-width:700px){.opciones{grid-template-columns:minmax(0,1fr)}}
+.sigue{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sg{border-radius:28px;padding:clamp(24px,3vw,36px);display:grid;gap:14px;align-content:start}
+.sg.c{background:var(--tinta);color:var(--piedra)}
+.sg.c p{color:rgba(232,229,223,.72)}
+.sg.s{background:var(--blanco)}
+.sg.s p{color:var(--suave)}
+.sg .q{font-size:13px;font-weight:600;border-radius:999px;padding:5px 11px;justify-self:start}
+.sg.c .q{background:rgba(201,184,227,.16);color:var(--lavanda)}
+.sg.s .q{background:var(--piedra2)}
+.sg h3{font-size:clamp(1.5rem,1.2rem + 1vw,2.1rem)}
+.sg .btn{justify-self:start}
+@media(max-width:800px){.sigue{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cc" viewBox="0 0 100 100"><rect x="31" y="10" width="14" height="54" rx="7" transform="rotate(-9 38 60)"/><rect x="55" y="10" width="14" height="54" rx="7" transform="rotate(9 62 60)"/><rect x="12" y="54" width="76" height="34" rx="17"/></symbol>
+  <symbol id="fl" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav"><div class="w"><div class="bar">
+  <a class="logo" href="index.html"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></a>
+</div></div></header>
+
+<main>
+<section class="hero-l" id="inicio">
+  <div class="w">
+    <div class="titulo">
+      <div data-revelar>
+        <span class="eti"><i></i>Webinar gratis · cada martes y siempre disponible</span>
+        <h1 style="margin-top:18px">Tu sueño, convertido en un plan de <em class="s">negocio.</em></h1>
+      </div>
+      <p data-revelar style="transition-delay:.1s">Una clase de Pepe Sevilla para armar tu oferta, tu plan de 99 días y tu forma de vender sin hacerlo todo a mano.<br>Velo en vivo el martes, o ahora mismo.</p>
+    </div>
+    <div class="opciones" data-revelar style="transition-delay:.14s">
+      <a class="op vivo" id="op-vivo" href="#">
+        <span class="k"><i></i>En vivo</span>
+        <h3 id="fecha-vivo">Martes, 6 pm CDMX</h3>
+        <p>Con preguntas en vivo al final.</p>
+        <span class="cuenta" id="cuenta" aria-live="polite"></span>
+      </a>
+      <button type="button" class="op ahora" id="op-ahora">
+        <span class="k">Ver ahora</span>
+        <h3>La versión grabada, cuando quieras.</h3>
+        <p id="txt-ahora">Disponible 24/7.</p>
+      </button>
+    </div>
+    <div class="vsl" id="video" hidden>
+      <div class="portada" role="img" aria-label="Portada del webinar">
+        <span class="marco"></span>
+        <div class="txt"><span>Pepe Sevilla · Dreamcubator by Happpy</span><b>La versión grabada sale de la masterclass del martes 15 de diciembre.</b></div>
+        <svg class="cap-g" fill="#C9B8E3" aria-hidden="true" viewBox="0 0 100 100"><use href="#cc"/></svg>
+        <span class="dur">muy pronto</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sigue" style="padding-top:clamp(60px,8vw,100px)">
+  <div class="w">
+    <div class="cabeza">
+      <div data-revelar><span class="eti"><i></i>Al terminar el webinar</span><h2 style="margin-top:18px">Tu siguiente <em class="s">paso.</em></h2></div>
+      <p data-revelar>Depende de cuánto vende hoy tu negocio.<br>Elige el que te toca.</p>
+    </div>
+    <div class="sigue">
+      <article class="sg c" data-revelar>
+        <span class="q">Vendo US$1,000 o más al mes</span>
+        <h3>Tu consultoría gratis de 21 minutos.</h3>
+        <p>Saca tu Sueño Score y, si calificas, vemos contigo cómo recuperar tu inversión en Studio o Startup.<br>111 lugares en total.</p>
+        <a class="btn lav" href="aplica.html#aplicar" data-sigue="consultoria">Sacar mi Sueño Score <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a>
+      </article>
+      <article class="sg s" data-revelar style="transition-delay:.08s">
+        <span class="q">Vendo menos de US$1,000 al mes</span>
+        <h3>Empieza con tus tools.</h3>
+        <p>El pack de Tools: tu Sueño Score completo, tu oferta, tu plan de 99 días y tus perfiles.<br>US$111, un solo pago.</p>
+        <a class="btn" href="pack.html" data-sigue="pack">Ver el pack, US$111 <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="w">
+  <div><span class="logo" style="padding:0;margin-bottom:12px"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></span><p>Sigue al conejo blanco.</p></div>
+  <p class="legal">Dreamcubator y sueñOS.io son de Happpy.<br>No prometemos ingresos ni resultados.<br>No hacemos reembolsos.<br>Precios en dólares (USD).<br>Para mayores de 18 años.</p>
+</div></footer>
+
+<script src="config.js"></script>
+<script>
+(()=>{
+const D=window.DREAM||{};
+const dl=o=>(window.dataLayer=window.dataLayer||[]).push(o);
+/* siguiente martes 6 pm CDMX = miércoles 00:00 UTC (CDMX sin horario de verano) */
+const prox=()=>{const n=new Date(),t=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()));let add=(3-t.getUTCDay()+7)%7;t.setUTCDate(t.getUTCDate()+add);if(t.getTime()+90*60000<n.getTime())t.setUTCDate(t.getUTCDate()+7);return t;};
+const ini=prox();
+document.getElementById("fecha-vivo").textContent=new Intl.DateTimeFormat("es-MX",{weekday:"long",day:"numeric",month:"long",timeZone:"America/Mexico_City"}).format(ini).replace(/^./,c=>c.toUpperCase())+", 6 pm CDMX";
+const cuenta=document.getElementById("cuenta");
+const tick=()=>{const ms=ini-new Date();if(ms<=0){cuenta.textContent="Está en vivo ahora";return;}const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60;cuenta.textContent=`Empieza en ${d?d+" d ":""}${h} h ${m} min`;};
+tick();setInterval(tick,30000);
+const vivo=document.getElementById("op-vivo");
+if(D.webinarVivo){vivo.href=D.webinarVivo;vivo.target="_blank";vivo.rel="noopener";}else{vivo.addEventListener("click",e=>e.preventDefault());vivo.title="La liga de la sala en vivo llega por correo y WhatsApp";}
+vivo.addEventListener("click",()=>dl({event:"webinar_vivo_click"}));
+const v=document.getElementById("video");
+if(!D.webinar24)document.getElementById("txt-ahora").textContent="Disponible 24/7 desde el miércoles 16 de diciembre.";
+document.getElementById("op-ahora").onclick=()=>{v.hidden=false;if(D.webinar24)v.innerHTML=/\.(mp4|webm)(\?|$)/.test(D.webinar24)?`<video src="${D.webinar24}" controls playsinline autoplay></video>`:`<iframe src="${D.webinar24}" title="Webinar de Dreamcubator" allow="autoplay; fullscreen" allowfullscreen></iframe>`;v.scrollIntoView({behavior:"smooth",block:"center"});dl({event:"webinar_24_play"});if(typeof fbq==="function")fbq("trackCustom","Webinar24Play");};
+document.querySelectorAll("[data-sigue]").forEach(a=>a.addEventListener("click",()=>dl({event:"webinar_siguiente",camino:a.dataset.sigue})));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target);}}),{threshold:.15});
+document.querySelectorAll("[data-revelar]").forEach(el=>io.observe(el));
+})();
+</script>
+</body>
+</html>
