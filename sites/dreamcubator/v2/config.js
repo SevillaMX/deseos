@@ -8,6 +8,7 @@ window.DREAM = {
   webinar24: "",        // video grabado del webinar, siempre disponible (sale de la masterclass del 15)
   plan33: "",           // checkout PayPal de Tu plan de 99 días, US$33 (página de gracias del registro)
   plan33mas22: "",      // checkout PayPal del plan US$33 + Perfil que vende US$22 = US$55, mismo pago
+  toolsCheckout: "",    // checkout de las 5 tools de US$11 · $222 MXN c/u; la página agrega ?tools=metodo,brandna,... con las elegidas
   comunidad:"https://comunidad.happpy.mba", consejosEndpoint:"/_api/hub/consejos", leadEndpoint: "/_api/hub/lead",
   grandOpeningISO: "2026-12-16T00:00:00Z"
 };
