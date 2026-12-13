@@ -7,7 +7,7 @@ window.SCORE = {
       ["¿Tienes por escrito a quién le vendes y qué problema le resuelves?","Describe a tu cliente ideal en tres líneas: quién es, qué le duele y qué ya intentó. Todo tu contenido sale de ahí."]]},
     {id:"oferta", nombre:"Oferta", q:[
       ["¿Tienes un producto o servicio con precio fijo que la gente ya compra?","Empaqueta lo que ya haces en una oferta con nombre, entregables y precio fijo. Sin precio fijo cada venta es una negociación."],
-      ["¿Tu oferta cuesta más de US$300, o su equivalente?","Con tickets bajos necesitas muchísimos clientes. Revisa si puedes armar una versión más completa que valga más de US$300."],
+      ["¿Tu oferta cuesta más de US$300 (~$6,000 MXN)?","Con tickets bajos necesitas muchísimos clientes. Revisa si puedes armar una versión más completa que valga más de US$300 (~$6,000 MXN)."],
       ["¿Puedes explicar en 30 segundos por qué te eligen a ti?","Escribe tu diferencia en una frase: qué haces distinto y qué resultado se llevan. Pruébala con tres clientes."]]},
     {id:"contenido", nombre:"Contenido y marca", q:[
       ["¿Publicas al menos 3 veces por semana?","Elige un formato que puedas sostener, como un reel corto de una toma, y publícalo 3 veces por semana durante 33 días."],
@@ -22,7 +22,7 @@ window.SCORE = {
       ["¿Algo de tu marketing funciona aunque tú no estés?","Automatiza una sola cosa esta semana: la bienvenida a quien te escribe por primera vez."],
       ["¿Sabes cuánto te cuesta conseguir un cliente?","Divide lo que gastaste en anuncios y herramientas el mes pasado entre los clientes nuevos. Ese número decide cuánto puedes invertir."]]}
   ],
-  ventas: ["Menos de US$1,000","US$1,000 a 5,000","US$5,000 a 20,000","Más de US$20,000"],
+  ventas: ["Menos de US$1,000 (~$20,000 MXN)","US$1,000 a 5,000 (~$20,000 a 100,000 MXN)","US$5,000 a 20,000 (~$100,000 a 400,000 MXN)","Más de US$20,000 (~$400,000 MXN)"],
   frenos: ["Tiempo","No sé qué hacer","No tengo equipo","No me alcanza","Otro"],
   prefs: ["Que lo hagan por mí (Studio)","Construirlo con guía (Startup)","Aprender yo solo (comunidad)"],
   inv: ["Sí","Sí, con plan","No por ahora"],

@@ -163,7 +163,7 @@
       </article>
       <article class="ruta-c pk" data-revelar style="transition-delay:.08s">
         <span class="eti"><i></i>Tu plan de 99 días</span>
-        <div class="monto">US$33<small>un solo pago</small></div>
+        <div class="monto">US$33<small>$666 MXN · un solo pago</small></div>
         <p>Tu Sueño Score completo, tu oferta y tu plan de 99 días, armados contigo por la IA, más la repetición de la masterclass.</p>
         <a class="btn claro" href="gracias.html#inicio">Ver mi plan de US$33 <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a>
       </article>
@@ -209,7 +209,7 @@ document.getElementById("lista-consejos").innerHTML=bajas.map((b,i)=>`<article c
 if(D.consejosEndpoint&&!ejemplo){fetch(D.consejosEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({areas:porArea.map(x=>({area:x.a.id,puntos:Math.round(x.v/3*100)})),si_no:d.r,meta:d.m,ticket_usd:d.t||null,freno:S.frenos[d.f],bajas:bajas.map(b=>b.a.id)})}).then(x=>x.ok?x.json():null).then(j=>{if(!j||!Array.isArray(j.consejos))return;j.consejos.forEach(c=>{const ul=document.querySelector(`ul[data-area="${c.area}"]`);if(ul&&Array.isArray(c.textos))ul.innerHTML=c.textos.map(t=>`<li><i><svg width="12" height="12"><use href="#ok"/></svg></i><span>${esc(t)}</span></li>`).join("");});}).catch(()=>{});}
 let mq="";
 if(d.m)mq+=`<div class="cita" data-revelar><span class="eti"><i></i>Tu meta a 99 días</span><q>${esc(d.m)}</q></div>`;
-if(d.t>0){const n=Math.ceil(3333/d.t);mq+=`<div class="calc" data-revelar style="transition-delay:.08s"><span class="eti" style="color:rgba(243,241,236,.7)"><i style="background:var(--lavanda)"></i>Para recuperar US$3,333</span><b class="n">${n} cliente${n===1?"":"s"}</b><p>de US$${d.t.toLocaleString("en-US")} en 99 días recuperan la inversión del programa.</p><small>Es un cálculo con tu precio, no una promesa.</small></div>`;}
+if(d.t>0){const n=Math.ceil(3333/d.t);mq+=`<div class="calc" data-revelar style="transition-delay:.08s"><span class="eti" style="color:rgba(243,241,236,.7)"><i style="background:var(--lavanda)"></i>Para recuperar US$3,333 · $66,666 MXN</span><b class="n">${n} cliente${n===1?"":"s"}</b><p>de US$${d.t.toLocaleString("en-US")} en 99 días recuperan la inversión del programa.</p><small>Es un cálculo con tu precio, no una promesa.</small></div>`;}
 if(mq)document.getElementById("meta-q").innerHTML=mq;else document.getElementById("meta").remove();
 const fijoA=document.getElementById("fijo-a");
 if(cal){document.getElementById("siguiente").hidden=false;if(D.calendario21)document.getElementById("cal").innerHTML=`<iframe src="${D.calendario21}" title="Agenda tu consultoría de 21 minutos" style="width:100%;min-height:620px;border:0;border-radius:18px;background:#fff"></iframe>`;}

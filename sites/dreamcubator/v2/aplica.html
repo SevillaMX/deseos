@@ -99,6 +99,26 @@
 @media(max-width:900px){.apl{grid-template-columns:minmax(0,1fr)}.apl .lado-a{position:static}}
 /* sueño score */
 [hidden]{display:none!important}
+/* etapas */
+.etapas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,64px)}
+.et{background:var(--blanco);border-radius:26px;padding:clamp(22px,2.6vw,30px);display:grid;gap:12px;align-content:start;box-shadow:0 1px 0 rgba(21,29,43,.04),0 16px 34px -26px rgba(21,29,43,.3);position:relative}
+.et .dias{font-size:13px;font-weight:600;color:var(--suave)}
+.et .n{font-family:var(--s);font-style:italic;font-size:46px;line-height:1;color:var(--purpura)}
+.et h3{font-size:clamp(1.3rem,1.1rem + .7vw,1.7rem)}
+.et ul{list-style:none;padding:0;display:grid;gap:8px}
+.et li{font-size:15px;color:var(--suave);display:flex;gap:10px}
+.et li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--purpura);margin-top:9px;flex:none}
+.et .ia{font-size:13px;color:var(--suave)}
+.et .cobro{margin-top:auto;border-top:1px solid var(--linea);padding-top:12px;font-weight:600;font-size:15px}
+.et .cobro small{display:block;font-weight:400;color:var(--suave);font-size:13px}
+.et:nth-child(2) .n{color:var(--petroleo)}
+.et:nth-child(3){background:var(--tinta);color:var(--piedra)}
+.et:nth-child(3) li,.et:nth-child(3) .ia,.et:nth-child(3) .dias,.et:nth-child(3) .cobro small{color:rgba(232,229,223,.7)}
+.et:nth-child(3) .n{color:var(--lavanda)}.et:nth-child(3) li:before{background:var(--lavanda)}
+.et:nth-child(3) .cobro{border-color:rgba(232,229,223,.14)}
+.etapas-t{margin-top:clamp(56px,7vw,90px);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}
+.etapas-t p{color:var(--suave);max-width:44ch}
+@media(max-width:900px){.etapas{grid-template-columns:minmax(0,1fr)}}
 .intro-s{display:grid;gap:16px}
 .intro-s h3{font-size:clamp(1.5rem,1.2rem + 1vw,2rem);letter-spacing:-.035em;line-height:1.08}
 .intro-s ul{list-style:none;padding:0;display:grid;gap:10px;margin:4px 0 8px}
@@ -220,7 +240,7 @@
           <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Seguimiento a tus prospectos</li>
           <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Tú solo decides</li>
         </ul>
-        <div class="monto">US$3,333<small>programa de 99 días · 3 pagos de US$1,111 (días 0, 33 y 66) · al día 99 decides si renuevas</small></div>
+        <div class="monto">US$3,333<small>$66,666 MXN · 99 días en 3 etapas de US$1,111 · $22,222 MXN · al día 99 decides si renuevas</small></div>
       </article>
       <article class="cam su" data-revelar style="transition-delay:.08s">
         <svg class="deco" fill="#F3F1EC" viewBox="0 0 100 100" aria-hidden="true"><use href="#cc"/></svg>
@@ -234,8 +254,17 @@
           <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Mastermind y comunidad</li>
           <li><i><svg width="12" height="12"><use href="#ok"/></svg></i>Cohort 01 cierra el viernes 8 de enero</li>
         </ul>
-        <div class="monto">US$3,333<small>programa de 99 días · 3 pagos de US$1,111 (días 0, 33 y 66) · el primer pago reserva tu lugar</small></div>
+        <div class="monto">US$3,333<small>$66,666 MXN · 99 días en 3 etapas de US$1,111 · $22,222 MXN · el primer pago reserva tu lugar</small></div>
       </article>
+    </div>
+    <div class="etapas-t" data-revelar>
+      <div><span class="eti"><i></i>El programa de 99 días</span><h2 style="margin-top:18px">Tres etapas de 33 <em class="s">días.</em></h2></div>
+      <p>Los dos caminos siguen las mismas tres etapas.<br>Pagas cada etapa al empezarla: US$1,111 · $22,222 MXN.<br>Al día 99 decides si renuevas.</p>
+    </div>
+    <div class="etapas">
+      <article class="et" data-revelar><span class="dias">Días 0 a 33</span><span class="n">01</span><h3>Confirma y traza</h3><ul><li>Tu Sueño Score</li><li>Validas tu idea sin audiencia, con investigación y las palabras de tu cliente</li><li>Tu método con nombre y tu oferta</li></ul><span class="ia">Con BranDNA y Offer Designer</span><div class="cobro">US$1,111 · $22,222 MXN<small>el día 0</small></div></article>
+      <article class="et" data-revelar style="transition-delay:.08s"><span class="dias">Días 34 a 66</span><span class="n">02</span><h3>Arma</h3><ul><li>Tus materiales y piezas: contenido, funnel y plantillas</li><li>Una misma estructura para cada pieza</li></ul><span class="ia">Con GTM y Profile Optimizer</span><div class="cobro">US$1,111 · $22,222 MXN<small>el día 33</small></div></article>
+      <article class="et" data-revelar style="transition-delay:.16s"><span class="dias">Días 67 a 99</span><span class="n">03</span><h3>Publica y pule</h3><ul><li>Grabas de una toma y lanzas</li><li>Anuncios, revisión y tu Sueño Score final</li><li>El día 99 decides cómo sigues</li></ul><span class="ia">Con tu coach de clase</span><div class="cobro">US$1,111 · $22,222 MXN<small>el día 66</small></div></article>
     </div>
   </div>
 </section>
@@ -282,7 +311,7 @@
     <div data-revelar>
       <details><summary>¿Cuál es la diferencia entre Studio y Startup?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>En Studio lo delegas: nuestro equipo y la IA operan tu marketing y tú apruebas.<br>En Startup aprendes a construirlo: 99 días en grupo pequeño, con mastermind.</p></details>
       <details><summary>¿Por qué cuestan lo mismo?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Porque los dos llevan el mismo tiempo de nuestro equipo durante los 99 días.<br>Lo que cambia es quién maneja.</p></details>
-      <details><summary>¿Cómo se paga?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Es un programa de 99 días por US$3,333.<br>Lo pagas en 3 pagos de US$1,111: el día 0, el 33 y el 66.<br>Al día 99 decides si renuevas.</p></details>
+      <details><summary>¿Cómo se paga?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Es un programa de 99 días por US$3,333 · $66,666 MXN.<br>Lo pagas en 3 pagos de US$1,111 · $22,222 MXN: el día 0, el 33 y el 66.<br>Al día 99 decides si renuevas.</p></details>
       <details><summary>¿Me garantizan ingresos?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No.<br>Garantizamos el trabajo diario hecho, o el sistema construido contigo.<br>Los resultados dependen de tu oferta, tu mercado y tus decisiones.</p></details>
       <details><summary>¿La consultoría cuesta?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No.<br>Son 21 minutos gratis para ver cómo recuperarías tu inversión y qué camino te conviene.<br>No te garantizamos resultados.</p></details>
       <details><summary>¿Hay reembolsos?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No hacemos reembolsos.<br>Por eso hablamos contigo antes: si no es para ti, te lo decimos en la consultoría.</p></details>
@@ -342,7 +371,7 @@ pasos.push({tipo:"form",area:"Para conocerte",html:`<span class="q" style="font-
 pasos.push({tipo:"form",area:"Para conocerte",html:`<label class="q" for="f-meta">¿Qué quieres lograr en los próximos 99 días?</label><input id="f-meta" name="m" type="text" maxlength="160" placeholder="Ej. Tener 10 clientes nuevos al mes" required>`});
 pasos.push({tipo:"form",area:"Para conocerte",html:`<span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Qué te frena hoy?</span>${radios("f",S.frenos,true)}`});
 pasos.push({tipo:"form",area:"Para conocerte",html:`<span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Cómo prefieres avanzar?</span>${radios("p",S.prefs)}`});
-pasos.push({tipo:"form",area:"Para conocerte",html:`<span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Puedes invertir US$3,333 en 99 días, en 3 pagos de US$1,111?</span>${radios("i",S.inv)}`});
+pasos.push({tipo:"form",area:"Para conocerte",html:`<span class="q" style="font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);font-weight:600;letter-spacing:-.03em">¿Puedes invertir US$3,333 · $66,666 MXN en 99 días, en 3 pagos de US$1,111 · $22,222 MXN?</span>${radios("i",S.inv)}`});
 pasos.push({tipo:"form",area:"Último paso",html:`<label class="q" for="f-mas">¿Algo más que debamos saber?</label><textarea id="f-mas" name="x" maxlength="500" placeholder="Opcional"></textarea>`});
 const f=document.getElementById("quiz"),cont=document.getElementById("pasos"),err=document.getElementById("err"),atras=document.getElementById("atras"),sig=document.getElementById("sig"),barra=document.getElementById("barra"),cuenta=document.getElementById("cuenta"),area=document.getElementById("area");
 cont.innerHTML=pasos.map((x,i)=>`<div class="paso-f" data-i="${i}">${x.html}</div>`).join("");
