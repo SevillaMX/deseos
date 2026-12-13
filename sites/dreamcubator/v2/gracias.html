@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ya estás dentro · Elige tus tools · Dreamcubator by Happpy</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Ya estás dentro de la comunidad y la clase. Elige tus tools: cinco herramientas de US$11 · $222 MXN cada una, en un solo pago. Tú decides cuántas y cuáles.">
+<meta name="claude:search" content="Página de gracias del registro gratis a la comunidad y la clase de Dreamcubator by Happpy. Confirma el registro y ofrece un selector de cinco tools de 11 dólares (222 pesos) cada una: Tu Método, BranDNA, Offer Designer, Plan de 99 días y Perfil que vende. El cliente elige cuántas y cuáles y paga todo en un solo pago. Incluye dos futuros, preguntas frecuentes y cierre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.aviso{margin-top:110px;background:var(--blanco);border-radius:22px;padding:16px 18px;display:flex;gap:14px;align-items:center;box-shadow:0 1px 0 rgba(21,29,43,.04),0 14px 30px -22px rgba(21,29,43,.3)}
+.aviso .cap{width:42px;height:42px;border-radius:14px;background:var(--petroleo);display:grid;place-items:center;flex:none}
+.aviso b{display:block}
+.aviso span{color:var(--suave);font-size:15px}
+.ph{padding:44px 0 20px}
+.ph .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.ph h1{font-size:clamp(2.6rem,1.5rem + 4.2vw,5.2rem)}
+.ph h1 em{color:var(--purpura)}
+.ph p.l{color:var(--suave);font-size:1.12rem;margin-top:22px;max-width:40ch}
+.oferta{background:var(--tinta);color:var(--piedra);border-radius:32px;padding:clamp(24px,3vw,36px);display:grid;gap:16px;box-shadow:0 40px 80px -40px rgba(21,29,43,.6);position:relative;overflow:hidden}
+.oferta .deco{position:absolute;right:-40px;top:-40px;width:220px;height:220px;opacity:.07;pointer-events:none}
+.oferta .tg{align-self:flex-start;justify-self:start;font-size:12px;font-weight:600;background:var(--lavanda);color:var(--tinta);border-radius:999px;padding:5px 11px}
+.oferta .monto{font-size:clamp(3rem,2.4rem + 2vw,4.4rem);font-weight:600;letter-spacing:-.06em;line-height:1}
+.oferta .monto small{display:block;font-size:14px;font-weight:400;letter-spacing:0;color:rgba(232,229,223,.66);margin-top:10px}
+.oferta ul{list-style:none;padding:0;display:grid;gap:10px}
+.oferta li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:rgba(232,229,223,.86)}
+.oferta li i{width:22px;height:22px;border-radius:7px;background:rgba(232,229,223,.12);display:grid;place-items:center;flex:none;margin-top:1px}
+.oferta .btn{width:100%}
+.oferta .no{font-size:14px;color:rgba(232,229,223,.6);text-align:center}
+.oferta .no a{text-decoration:underline}
+.pend{font-size:12.5px;border:1px dashed rgba(232,229,223,.35);border-radius:10px;padding:8px 10px;color:rgba(232,229,223,.7)}
+@media(max-width:900px){.ph .w{grid-template-columns:minmax(0,1fr)}}
+.incl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.incl article{background:var(--blanco);border-radius:26px;padding:24px;display:flex;flex-direction:column;gap:10px;min-height:250px;box-shadow:0 1px 0 rgba(21,29,43,.04),0 16px 34px -24px rgba(21,29,43,.28)}
+.incl .ic{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;margin-bottom:auto}
+.incl h3{font-size:1.35rem}
+.incl p{color:var(--suave);font-size:15px}
+.incl .chip-p{align-self:flex-start;font-size:12px;border:1px dashed rgba(21,29,43,.3);border-radius:999px;padding:3px 9px;color:var(--suave)}
+@media(max-width:1000px){.incl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.incl{grid-template-columns:minmax(0,1fr)}.incl article{min-height:0}}
+.bump{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;background:rgba(201,184,227,.1);border:1.5px dashed rgba(201,184,227,.55);border-radius:18px;padding:14px 16px;cursor:pointer;transition:background .2s,border-color .2s}
+.bump:has(input:checked){background:rgba(201,184,227,.2);border-style:solid;border-color:var(--lavanda)}
+.bump input{width:20px;height:20px;accent-color:var(--lavanda);margin-top:2px}
+.bump b{display:block;color:#F3F1EC;font-size:15.5px}
+.bump span{font-size:14px;color:rgba(232,229,223,.72)}
+.total{display:flex;justify-content:space-between;font-size:15px;color:rgba(232,229,223,.7);border-top:1px solid rgba(232,229,223,.12);padding-top:12px}
+.total b{color:#F3F1EC;font-size:17px}
+.incl article.extra{background:var(--tinta);color:var(--piedra)}
+.incl article.extra p{color:rgba(232,229,223,.7)}
+.incl article.extra .chip-p{border-color:rgba(232,229,223,.35);color:rgba(232,229,223,.7)}
+.ancla{font-size:14px;color:rgba(232,229,223,.66);margin-bottom:-8px}
+.ancla s,.total s{color:rgba(232,229,223,.5);font-weight:400}
+.solo{font-size:13px;color:var(--lavanda);margin-top:-6px}
+.tools{display:grid;gap:10px}
+.tool{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:rgba(232,229,223,.06);border:1.5px solid rgba(232,229,223,.14);border-radius:18px;padding:13px 15px;cursor:pointer;transition:background .2s,border-color .2s}
+.tool:has(input:checked){background:rgba(201,184,227,.16);border-color:var(--lavanda)}
+.tool input{width:20px;height:20px;accent-color:var(--lavanda)}
+.tool b{display:block;color:#F3F1EC;font-size:15.5px;font-weight:600}
+.tool b em{font-family:"Instrument Serif",serif;font-weight:400;font-size:1.12em;color:var(--lavanda)}
+.tool span{display:block;font-size:13.5px;color:rgba(232,229,223,.7);margin-top:2px}
+.tool .px{font-size:12.5px;color:rgba(232,229,223,.75);text-align:right;white-space:nowrap;line-height:1.35}
+.tool .px strong{display:block;color:#F3F1EC;font-size:14px}
+.cab{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.todas{font-size:14px;color:var(--lavanda);text-decoration:underline;background:none;border:0;cursor:pointer;font:inherit;padding:0}
+.btn[aria-disabled]{opacity:.55;cursor:not-allowed}
+@media(max-width:460px){.tool{grid-template-columns:auto minmax(0,1fr)}.tool .px{grid-column:2;text-align:left}.tool .px strong{display:inline;margin-right:6px}}
+.futuros2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.futuros2 div{border-radius:26px;padding:28px;box-shadow:inset 0 0 0 1px var(--linea)}
+.futuros2 .si{background:var(--purpura);color:#F3F1EC;box-shadow:none}
+.futuros2 b{display:block;font-size:1.3rem;letter-spacing:-.03em;margin-bottom:8px}
+.futuros2 p{color:var(--suave)}
+.futuros2 .si p{color:rgba(243,241,236,.8)}
+@media(max-width:800px){.futuros2{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cc" viewBox="0 0 100 100"><rect x="31" y="10" width="14" height="54" rx="7" transform="rotate(-9 38 60)"/><rect x="55" y="10" width="14" height="54" rx="7" transform="rotate(9 62 60)"/><rect x="12" y="54" width="76" height="34" rx="17"/></symbol>
+  <symbol id="fl" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ok" viewBox="0 0 12 12"><path d="M2.5 6.2 5 8.5l4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav"><div class="w"><div class="bar">
+  <span class="logo"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></span>
+</div></div></header>
+
+<main>
+<section id="inicio">
+  <div class="w"><div class="aviso" data-revelar><span class="cap"><svg width="16" height="16" style="color:#fff"><use href="#ok"/></svg></span><div><b>Ya estás dentro: tu lugar en la comunidad y en el webinar.</b><span>Te mandamos la liga por correo y por WhatsApp. <a href="webinar.html" style="text-decoration:underline;font-weight:500;color:var(--tinta)">Velo el martes en vivo o ahora mismo →</a></span></div></div></div>
+  <div class="ph"><div class="w">
+    <div data-revelar>
+      <span class="eti"><i></i>Tu primer paso · un solo pago</span>
+      <h1 style="margin-top:18px">Elige tus <em class="s">tools.</em></h1>
+      <p class="l">Son cinco herramientas y cada una cuesta US$11 · $222 MXN.<br>Llévate una, dos o las cinco: tú decides cuántas y cuáles.<br>Cada una te hace preguntas sencillas y la IA arma el resultado contigo, para que en la clase ya no empieces de cero.</p>
+    </div>
+    <div class="oferta" data-revelar style="transition-delay:.1s">
+      <svg class="deco" fill="#E8E5DF" viewBox="0 0 100 100" aria-hidden="true"><use href="#cc"/></svg>
+      <div class="cab"><span class="tg">US$11 · $222 MXN cada una</span><button type="button" class="todas" id="todas">Elegir las 5</button></div>
+      <div class="tools" id="tools">
+        <label class="tool"><input type="checkbox" name="tool" value="metodo"><div><b>Tu <em>Método</em></b><span>Tu forma única de lograr el resultado, con nombre y pasos: tu propiedad intelectual.</span></div><div class="px"><strong>US$11</strong>$222 MXN</div></label>
+        <label class="tool"><input type="checkbox" name="tool" value="brandna"><div><b>BranDNA</b><span>Tu marca en un manual vivo: voz, colores, letra y cómo te ves.</span></div><div class="px"><strong>US$11</strong>$222 MXN</div></label>
+        <label class="tool"><input type="checkbox" name="tool" value="oferta"><div><b>Offer Designer</b><span>Tu cliente ideal, tu promesa, tu precio con margen real y tus niveles.</span></div><div class="px"><strong>US$11</strong>$222 MXN</div></label>
+        <label class="tool"><input type="checkbox" name="tool" value="plan99"><div><b>Plan de 99 días</b><span>De tu meta a tu semana: qué hacer cada lunes y qué número mirar.</span></div><div class="px"><strong>US$11</strong>$222 MXN</div></label>
+        <label class="tool"><input type="checkbox" name="tool" value="perfil"><div><b>Perfil que vende</b><span>Foto, bio, ligas y llamada a la acción de tus perfiles, listos para vender.</span></div><div class="px"><strong>US$11</strong>$222 MXN</div></label>
+      </div>
+      <div class="total"><span id="cuantas">Elige al menos una</span><b id="total">US$0 · $0 MXN</b></div>
+      <p class="solo">Un solo pago, sin mensualidades. Si vives en México pagas en pesos, IVA incluido.</p>
+      <p class="pend">PEPE: confirmar las 5 tools (propuesta: Tu Método, BranDNA, Offer Designer, Plan de 99 días y Perfil que vende).</p>
+      <a class="btn lav" id="pagar" href="#" aria-disabled="true"><span class="mt">Elige tus tools</span> <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a>
+      <p class="no"><a id="no-gracias" href="https://comunidad.happpy.mba">No, gracias, me voy a la comunidad</a></p>
+    </div>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:clamp(60px,8vw,110px)">
+  <div class="w">
+    <div class="futuros2">
+      <div data-revelar><b>Si solo vas a la clase</b><p>Te llevas ideas buenas, y el lunes tienes que armar todo desde cero.</p></div>
+      <div class="si" data-revelar style="transition-delay:.08s"><b>Si empiezas hoy</b><p>Llegas a la clase con tu método, tu oferta o tu plan listos, y sales sabiendo qué hacer el lunes.<br>Si después quieres Studio o Startup, ya traes la mitad del camino.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="preguntas" style="padding-top:0">
+  <div class="w faq">
+    <div data-revelar><span class="eti"><i></i>Preguntas</span><h2 style="margin-top:18px">Antes de <em class="s">decidir.</em></h2></div>
+    <div data-revelar>
+      <details><summary>¿Es un pago único?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Sí.<br>Cada tool cuesta US$11 · $222 MXN y pagas todas las que elijas en un solo pago.<br>Las cinco: US$55 · $1,110 MXN.<br>Sin mensualidades.</p></details>
+      <details><summary>¿Cómo entro?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Al pagar te llega tu acceso por correo y por WhatsApp.<br>Puedes empezar hoy mismo.</p></details>
+      <details><summary>¿Cuál elijo primero?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Tu Método.<br>Es tu forma única de dar el resultado, y todo lo demás se arma encima de él.<br>Si ya lo tienes claro, empieza por la que más te urja.</p></details>
+      <details><summary>¿Necesito comprarlo para ir a la clase?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No.<br>La clase y la comunidad son gratis.<br>Las tools son para quien quiere llegar con su negocio ya armado.</p></details>
+      <details><summary>¿Puedo aplicar a Studio o Startup después?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>Sí, cuando quieras.<br>La Cohort 01 de Startup cierra el viernes 8 de enero.</p></details>
+      <details><summary>¿Y si no me sirve?<span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6"/></svg></span></summary><p>No hacemos reembolsos.<br>Por eso entras al instante y lo pruebas hoy mismo con tu propio negocio.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding:0 0 40px">
+  <div class="w">
+    <div class="cierre" data-revelar>
+      <svg class="conejo-g" fill="#F3F1EC" aria-hidden="true" viewBox="0 0 100 100"><use href="#cc"/></svg>
+      <div><span class="eti" style="color:rgba(243,241,236,.7)"><i style="background:#C9B8E3"></i>Mi sueño es hacer el tuyo realidad</span><h2 style="margin-top:18px">Tu sueño ya esperó <em class="s">suficiente.</em></h2><p>Cinco tools de US$11 · $222 MXN cada una.<br>Tú eliges cuántas y cuáles, en un solo pago.</p></div>
+      <div><a class="btn lav" href="#inicio">Elegir mis tools <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="w">
+  <div><span class="logo" style="padding:0;margin-bottom:12px"><span class="cap"><svg fill="#E8E5DF"><use href="#cc"/></svg></span>Dreamcubator <small>by Happpy</small></span><p>Sigue al conejo blanco.</p></div>
+  <p class="legal">sueñOS.io y Dreamcubator son de Happpy.<br>No prometemos ingresos ni resultados.<br>No hacemos reembolsos.<br>Precios en dólares (USD); en México se cobran en pesos con IVA incluido.<br>Para mayores de 18 años.</p>
+</div></footer>
+
+<div class="fijo" id="fijo"><a class="btn" href="#inicio">Elegir mis tools <span class="fl"><svg width="14" height="14"><use href="#fl"/></svg></span></a></div>
+
+<script src="config.js"></script>
+<script>
+(()=>{
+const D=window.DREAM||{};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target);}}),{threshold:.15});
+document.querySelectorAll("[data-revelar]").forEach(el=>io.observe(el));
+const pagar=document.getElementById("pagar"),total=document.getElementById("total"),cuantas=document.getElementById("cuantas");
+const cajas=[...document.querySelectorAll('#tools input[name="tool"]')];
+if(D.comunidad)document.getElementById("no-gracias").href=D.comunidad;
+const mxn=n=>"$"+(n*222).toLocaleString("en-US")+" MXN";
+const elegidas=()=>cajas.filter(c=>c.checked).map(c=>c.value);
+const liga=()=>{const ids=elegidas(),n=ids.length;total.textContent="US$"+(11*n)+" · "+mxn(n);cuantas.textContent=n?(n===1?"1 tool":n+" tools")+", un solo pago":"Elige al menos una";
+document.getElementById("todas").textContent=n===5?"Quitar todas":"Elegir las 5";
+pagar.querySelector(".mt").textContent=n?"Llevar "+(n===1?"mi tool":"mis "+n+" tools")+", US$"+(11*n):"Elige tus tools";
+const u=n&&D.toolsCheckout?D.toolsCheckout+(D.toolsCheckout.includes("?")?"&":"?")+"tools="+ids.join(","):"";
+if(u){pagar.href=u;pagar.rel="noopener";pagar.removeAttribute("aria-disabled");pagar.title="";}else{pagar.href="#";pagar.setAttribute("aria-disabled","true");pagar.title=n?"Liga de pago pendiente":"Elige al menos una tool";}};
+cajas.forEach(c=>c.addEventListener("change",()=>{liga();(window.dataLayer=window.dataLayer||[]).push({event:"tool_cambio",tool:c.value,elegida:c.checked,total:elegidas().length});}));
+document.getElementById("todas").addEventListener("click",()=>{const todas=elegidas().length<5;cajas.forEach(c=>c.checked=todas);liga();});
+pagar.addEventListener("click",e=>{if(pagar.getAttribute("aria-disabled")){e.preventDefault();return;}const ids=elegidas();(window.dataLayer=window.dataLayer||[]).push({event:"checkout_tools",tools:ids,total:ids.length});if(typeof fbq==="function")fbq("track","InitiateCheckout",{value:11*ids.length,currency:"USD",content_ids:ids,num_items:ids.length});});
+liga();
+const fijo=document.getElementById("fijo"),ini=document.getElementById("inicio");
+new IntersectionObserver(([e])=>fijo.classList.toggle("ver",!e.isIntersecting)).observe(ini);
+const vistas=new Set();
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id||"cierre";window.dispatchEvent(new CustomEvent("escena:cambio",{detail:{pagina:"gracias",escena:id}}));if(vistas.has(id))return;vistas.add(id);(window.dataLayer=window.dataLayer||[]).push({event:"escena_cambio",pagina:"gracias",escena:id});if(typeof fbq==="function")fbq("trackCustom","EscenaVista",{pagina:"gracias",escena:id});}),{threshold:.4});
+document.querySelectorAll("main>section").forEach(s=>sio.observe(s));
+})();
+</script>
+</body>
+</html>
